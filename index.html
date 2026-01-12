@@ -1,0 +1,2945 @@
+<!DOCTYPE html>
+<html lang="en-US">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Embrio Fun</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="max-image-preview:large" />
+    <title>Embrio Fun</title>
+    <link
+      rel="alternate"
+      type="application/rss+xml"
+      title="Embrio Fun &raquo; Feed"
+      href="https://embrio.fun/index.php/feed/"
+    />
+    <link
+      rel="alternate"
+      type="application/rss+xml"
+      title="Embrio Fun &raquo; Comments Feed"
+      href="https://embrio.fun/index.php/comments/feed/"
+    />
+    <link
+      rel="alternate"
+      title="oEmbed (JSON)"
+      type="application/json+oembed"
+      href="https://embrio.fun/index.php/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fembrio.fun%2F"
+    />
+    <link
+      rel="alternate"
+      title="oEmbed (XML)"
+      type="text/xml+oembed"
+      href="https://embrio.fun/index.php/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fembrio.fun%2F&#038;format=xml"
+    />
+    <style id="wp-img-auto-sizes-contain-inline-css">
+      img:is([sizes="auto" i], [sizes^="auto," i]) {
+        contain-intrinsic-size: 3000px 1500px;
+      }
+      /*# sourceURL=wp-img-auto-sizes-contain-inline-css */
+    </style>
+
+    <style id="wp-emoji-styles-inline-css">
+      img.wp-smiley,
+      img.emoji {
+        display: inline !important;
+        border: none !important;
+        box-shadow: none !important;
+        height: 1em !important;
+        width: 1em !important;
+        margin: 0 0.07em !important;
+        vertical-align: -0.1em !important;
+        background: none !important;
+        padding: 0 !important;
+      }
+      /*# sourceURL=wp-emoji-styles-inline-css */
+    </style>
+    <style id="wp-block-library-inline-css">
+      :root {
+        --wp-block-synced-color: #7a00df;
+        --wp-block-synced-color--rgb: 122, 0, 223;
+        --wp-bound-block-color: var(--wp-block-synced-color);
+        --wp-editor-canvas-background: #ddd;
+        --wp-admin-theme-color: #007cba;
+        --wp-admin-theme-color--rgb: 0, 124, 186;
+        --wp-admin-theme-color-darker-10: #006ba1;
+        --wp-admin-theme-color-darker-10--rgb: 0, 107, 160.5;
+        --wp-admin-theme-color-darker-20: #005a87;
+        --wp-admin-theme-color-darker-20--rgb: 0, 90, 135;
+        --wp-admin-border-width-focus: 2px;
+      }
+      @media (min-resolution: 192dpi) {
+        :root {
+          --wp-admin-border-width-focus: 1.5px;
+        }
+      }
+      .wp-element-button {
+        cursor: pointer;
+      }
+      :root .has-very-light-gray-background-color {
+        background-color: #eee;
+      }
+      :root .has-very-dark-gray-background-color {
+        background-color: #313131;
+      }
+      :root .has-very-light-gray-color {
+        color: #eee;
+      }
+      :root .has-very-dark-gray-color {
+        color: #313131;
+      }
+      :root .has-vivid-green-cyan-to-vivid-cyan-blue-gradient-background {
+        background: linear-gradient(135deg, #00d084, #0693e3);
+      }
+      :root .has-purple-crush-gradient-background {
+        background: linear-gradient(135deg, #34e2e4, #4721fb 50%, #ab1dfe);
+      }
+      :root .has-hazy-dawn-gradient-background {
+        background: linear-gradient(135deg, #faaca8, #dad0ec);
+      }
+      :root .has-subdued-olive-gradient-background {
+        background: linear-gradient(135deg, #fafae1, #67a671);
+      }
+      :root .has-atomic-cream-gradient-background {
+        background: linear-gradient(135deg, #fdd79a, #004a59);
+      }
+      :root .has-nightshade-gradient-background {
+        background: linear-gradient(135deg, #330968, #31cdcf);
+      }
+      :root .has-midnight-gradient-background {
+        background: linear-gradient(135deg, #020381, #2874fc);
+      }
+      :root {
+        --wp--preset--font-size--normal: 16px;
+        --wp--preset--font-size--huge: 42px;
+      }
+      .has-regular-font-size {
+        font-size: 1em;
+      }
+      .has-larger-font-size {
+        font-size: 2.625em;
+      }
+      .has-normal-font-size {
+        font-size: var(--wp--preset--font-size--normal);
+      }
+      .has-huge-font-size {
+        font-size: var(--wp--preset--font-size--huge);
+      }
+      .has-text-align-center {
+        text-align: center;
+      }
+      .has-text-align-left {
+        text-align: left;
+      }
+      .has-text-align-right {
+        text-align: right;
+      }
+      .has-fit-text {
+        white-space: nowrap !important;
+      }
+      #end-resizable-editor-section {
+        display: none;
+      }
+      .aligncenter {
+        clear: both;
+      }
+      .items-justified-left {
+        justify-content: flex-start;
+      }
+      .items-justified-center {
+        justify-content: center;
+      }
+      .items-justified-right {
+        justify-content: flex-end;
+      }
+      .items-justified-space-between {
+        justify-content: space-between;
+      }
+      .screen-reader-text {
+        border: 0;
+        clip-path: inset(50%);
+        height: 1px;
+        margin: -1px;
+        overflow: hidden;
+        padding: 0;
+        position: absolute;
+        width: 1px;
+        word-wrap: normal !important;
+      }
+      .screen-reader-text:focus {
+        background-color: #ddd;
+        clip-path: none;
+        color: #444;
+        display: block;
+        font-size: 1em;
+        height: auto;
+        left: 5px;
+        line-height: normal;
+        padding: 15px 23px 14px;
+        text-decoration: none;
+        top: 5px;
+        width: auto;
+        z-index: 100000;
+      }
+      html :where(.has-border-color) {
+        border-style: solid;
+      }
+      html :where([style*="border-top-color"]) {
+        border-top-style: solid;
+      }
+      html :where([style*="border-right-color"]) {
+        border-right-style: solid;
+      }
+      html :where([style*="border-bottom-color"]) {
+        border-bottom-style: solid;
+      }
+      html :where([style*="border-left-color"]) {
+        border-left-style: solid;
+      }
+      html :where([style*="border-width"]) {
+        border-style: solid;
+      }
+      html :where([style*="border-top-width"]) {
+        border-top-style: solid;
+      }
+      html :where([style*="border-right-width"]) {
+        border-right-style: solid;
+      }
+      html :where([style*="border-bottom-width"]) {
+        border-bottom-style: solid;
+      }
+      html :where([style*="border-left-width"]) {
+        border-left-style: solid;
+      }
+      html :where(img[class*="wp-image-"]) {
+        height: auto;
+        max-width: 100%;
+      }
+      :where(figure) {
+        margin: 0 0 1em;
+      }
+      html :where(.is-position-sticky) {
+        --wp-admin--admin-bar--position-offset: var(
+          --wp-admin--admin-bar--height,
+          0px
+        );
+      }
+      @media screen and (max-width: 600px) {
+        html :where(.is-position-sticky) {
+          --wp-admin--admin-bar--position-offset: 0px;
+        }
+      }
+      /*# sourceURL=/wp-includes/css/dist/block-library/common.min.css */
+    </style>
+    <style id="global-styles-inline-css">
+      :root {
+        --wp--preset--aspect-ratio--square: 1;
+        --wp--preset--aspect-ratio--4-3: 4/3;
+        --wp--preset--aspect-ratio--3-4: 3/4;
+        --wp--preset--aspect-ratio--3-2: 3/2;
+        --wp--preset--aspect-ratio--2-3: 2/3;
+        --wp--preset--aspect-ratio--16-9: 16/9;
+        --wp--preset--aspect-ratio--9-16: 9/16;
+        --wp--preset--color--black: #000000;
+        --wp--preset--color--cyan-bluish-gray: #abb8c3;
+        --wp--preset--color--white: #ffffff;
+        --wp--preset--color--pale-pink: #f78da7;
+        --wp--preset--color--vivid-red: #cf2e2e;
+        --wp--preset--color--luminous-vivid-orange: #ff6900;
+        --wp--preset--color--luminous-vivid-amber: #fcb900;
+        --wp--preset--color--light-green-cyan: #7bdcb5;
+        --wp--preset--color--vivid-green-cyan: #00d084;
+        --wp--preset--color--pale-cyan-blue: #8ed1fc;
+        --wp--preset--color--vivid-cyan-blue: #0693e3;
+        --wp--preset--color--vivid-purple: #9b51e0;
+        --wp--preset--color--base: #ffffff;
+        --wp--preset--color--contrast: #111111;
+        --wp--preset--color--accent-1: #ffee58;
+        --wp--preset--color--accent-2: #f6cff4;
+        --wp--preset--color--accent-3: #503aa8;
+        --wp--preset--color--accent-4: #686868;
+        --wp--preset--color--accent-5: #fbfaf3;
+        --wp--preset--color--accent-6: color-mix(
+          in srgb,
+          currentColor 20%,
+          transparent
+        );
+        --wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(
+          135deg,
+          rgb(6, 147, 227) 0%,
+          rgb(155, 81, 224) 100%
+        );
+        --wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(
+          135deg,
+          rgb(122, 220, 180) 0%,
+          rgb(0, 208, 130) 100%
+        );
+        --wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(
+          135deg,
+          rgb(252, 185, 0) 0%,
+          rgb(255, 105, 0) 100%
+        );
+        --wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(
+          135deg,
+          rgb(255, 105, 0) 0%,
+          rgb(207, 46, 46) 100%
+        );
+        --wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(
+          135deg,
+          rgb(238, 238, 238) 0%,
+          rgb(169, 184, 195) 100%
+        );
+        --wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(
+          135deg,
+          rgb(74, 234, 220) 0%,
+          rgb(151, 120, 209) 20%,
+          rgb(207, 42, 186) 40%,
+          rgb(238, 44, 130) 60%,
+          rgb(251, 105, 98) 80%,
+          rgb(254, 248, 76) 100%
+        );
+        --wp--preset--gradient--blush-light-purple: linear-gradient(
+          135deg,
+          rgb(255, 206, 236) 0%,
+          rgb(152, 150, 240) 100%
+        );
+        --wp--preset--gradient--blush-bordeaux: linear-gradient(
+          135deg,
+          rgb(254, 205, 165) 0%,
+          rgb(254, 45, 45) 50%,
+          rgb(107, 0, 62) 100%
+        );
+        --wp--preset--gradient--luminous-dusk: linear-gradient(
+          135deg,
+          rgb(255, 203, 112) 0%,
+          rgb(199, 81, 192) 50%,
+          rgb(65, 88, 208) 100%
+        );
+        --wp--preset--gradient--pale-ocean: linear-gradient(
+          135deg,
+          rgb(255, 245, 203) 0%,
+          rgb(182, 227, 212) 50%,
+          rgb(51, 167, 181) 100%
+        );
+        --wp--preset--gradient--electric-grass: linear-gradient(
+          135deg,
+          rgb(202, 248, 128) 0%,
+          rgb(113, 206, 126) 100%
+        );
+        --wp--preset--gradient--midnight: linear-gradient(
+          135deg,
+          rgb(2, 3, 129) 0%,
+          rgb(40, 116, 252) 100%
+        );
+        --wp--preset--font-size--small: 0.875rem;
+        --wp--preset--font-size--medium: clamp(
+          1rem,
+          1rem + ((1vw - 0.2rem) * 0.196),
+          1.125rem
+        );
+        --wp--preset--font-size--large: clamp(
+          1.125rem,
+          1.125rem + ((1vw - 0.2rem) * 0.392),
+          1.375rem
+        );
+        --wp--preset--font-size--x-large: clamp(
+          1.75rem,
+          1.75rem + ((1vw - 0.2rem) * 0.392),
+          2rem
+        );
+        --wp--preset--font-size--xx-large: clamp(
+          2.15rem,
+          2.15rem + ((1vw - 0.2rem) * 1.333),
+          3rem
+        );
+        --wp--preset--font-family--manrope: Manrope, sans-serif;
+        --wp--preset--font-family--fira-code: "Fira Code", monospace;
+        --wp--preset--spacing--20: 10px;
+        --wp--preset--spacing--30: 20px;
+        --wp--preset--spacing--40: 30px;
+        --wp--preset--spacing--50: clamp(30px, 5vw, 50px);
+        --wp--preset--spacing--60: clamp(30px, 7vw, 70px);
+        --wp--preset--spacing--70: clamp(50px, 7vw, 90px);
+        --wp--preset--spacing--80: clamp(70px, 10vw, 140px);
+        --wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);
+        --wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);
+        --wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);
+        --wp--preset--shadow--outlined: 6px 6px 0px -3px rgb(255, 255, 255),
+          6px 6px rgb(0, 0, 0);
+        --wp--preset--shadow--crisp: 6px 6px 0px rgb(0, 0, 0);
+      }
+      :root {
+        --wp--style--global--content-size: 645px;
+        --wp--style--global--wide-size: 1340px;
+      }
+      :where(body) {
+        margin: 0;
+      }
+      .wp-site-blocks {
+        padding-top: var(--wp--style--root--padding-top);
+        padding-bottom: var(--wp--style--root--padding-bottom);
+      }
+      .has-global-padding {
+        padding-right: var(--wp--style--root--padding-right);
+        padding-left: var(--wp--style--root--padding-left);
+      }
+      .has-global-padding > .alignfull {
+        margin-right: calc(var(--wp--style--root--padding-right) * -1);
+        margin-left: calc(var(--wp--style--root--padding-left) * -1);
+      }
+      .has-global-padding
+        :where(:not(.alignfull.is-layout-flow)
+          > .has-global-padding:not(.wp-block-block, .alignfull)) {
+        padding-right: 0;
+        padding-left: 0;
+      }
+      .has-global-padding
+        :where(:not(.alignfull.is-layout-flow)
+          > .has-global-padding:not(.wp-block-block, .alignfull))
+        > .alignfull {
+        margin-left: 0;
+        margin-right: 0;
+      }
+      .wp-site-blocks > .alignleft {
+        float: left;
+        margin-right: 2em;
+      }
+      .wp-site-blocks > .alignright {
+        float: right;
+        margin-left: 2em;
+      }
+      .wp-site-blocks > .aligncenter {
+        justify-content: center;
+        margin-left: auto;
+        margin-right: auto;
+      }
+      :where(.wp-site-blocks) > * {
+        margin-block-start: 1.2rem;
+        margin-block-end: 0;
+      }
+      :where(.wp-site-blocks) > :first-child {
+        margin-block-start: 0;
+      }
+      :where(.wp-site-blocks) > :last-child {
+        margin-block-end: 0;
+      }
+      :root {
+        --wp--style--block-gap: 1.2rem;
+      }
+      :root :where(.is-layout-flow) > :first-child {
+        margin-block-start: 0;
+      }
+      :root :where(.is-layout-flow) > :last-child {
+        margin-block-end: 0;
+      }
+      :root :where(.is-layout-flow) > * {
+        margin-block-start: 1.2rem;
+        margin-block-end: 0;
+      }
+      :root :where(.is-layout-constrained) > :first-child {
+        margin-block-start: 0;
+      }
+      :root :where(.is-layout-constrained) > :last-child {
+        margin-block-end: 0;
+      }
+      :root :where(.is-layout-constrained) > * {
+        margin-block-start: 1.2rem;
+        margin-block-end: 0;
+      }
+      :root :where(.is-layout-flex) {
+        gap: 1.2rem;
+      }
+      :root :where(.is-layout-grid) {
+        gap: 1.2rem;
+      }
+      .is-layout-flow > .alignleft {
+        float: left;
+        margin-inline-start: 0;
+        margin-inline-end: 2em;
+      }
+      .is-layout-flow > .alignright {
+        float: right;
+        margin-inline-start: 2em;
+        margin-inline-end: 0;
+      }
+      .is-layout-flow > .aligncenter {
+        margin-left: auto !important;
+        margin-right: auto !important;
+      }
+      .is-layout-constrained > .alignleft {
+        float: left;
+        margin-inline-start: 0;
+        margin-inline-end: 2em;
+      }
+      .is-layout-constrained > .alignright {
+        float: right;
+        margin-inline-start: 2em;
+        margin-inline-end: 0;
+      }
+      .is-layout-constrained > .aligncenter {
+        margin-left: auto !important;
+        margin-right: auto !important;
+      }
+      .is-layout-constrained
+        > :where(:not(.alignleft):not(.alignright):not(.alignfull)) {
+        max-width: var(--wp--style--global--content-size);
+        margin-left: auto !important;
+        margin-right: auto !important;
+      }
+      .is-layout-constrained > .alignwide {
+        max-width: var(--wp--style--global--wide-size);
+      }
+      body .is-layout-flex {
+        display: flex;
+      }
+      .is-layout-flex {
+        flex-wrap: wrap;
+        align-items: center;
+      }
+      .is-layout-flex > :is(*, div) {
+        margin: 0;
+      }
+      body .is-layout-grid {
+        display: grid;
+      }
+      .is-layout-grid > :is(*, div) {
+        margin: 0;
+      }
+      body {
+        background-color: var(--wp--preset--color--base);
+        color: var(--wp--preset--color--contrast);
+        font-family: var(--wp--preset--font-family--manrope);
+        font-size: var(--wp--preset--font-size--large);
+        font-weight: 300;
+        letter-spacing: -0.1px;
+        line-height: 1.4;
+        --wp--style--root--padding-top: 0px;
+        --wp--style--root--padding-right: var(--wp--preset--spacing--50);
+        --wp--style--root--padding-bottom: 0px;
+        --wp--style--root--padding-left: var(--wp--preset--spacing--50);
+      }
+      a:where(:not(.wp-element-button)) {
+        color: currentColor;
+        text-decoration: underline;
+      }
+      :root :where(a:where(:not(.wp-element-button)):hover) {
+        text-decoration: none;
+      }
+      h1,
+      h2,
+      h3,
+      h4,
+      h5,
+      h6 {
+        font-weight: 400;
+        letter-spacing: -0.1px;
+        line-height: 1.125;
+      }
+      h1 {
+        font-size: var(--wp--preset--font-size--xx-large);
+      }
+      h2 {
+        font-size: var(--wp--preset--font-size--x-large);
+      }
+      h3 {
+        font-size: var(--wp--preset--font-size--large);
+      }
+      h4 {
+        font-size: var(--wp--preset--font-size--medium);
+      }
+      h5 {
+        font-size: var(--wp--preset--font-size--small);
+        letter-spacing: 0.5px;
+      }
+      h6 {
+        font-size: var(--wp--preset--font-size--small);
+        font-weight: 700;
+        letter-spacing: 1.4px;
+        text-transform: uppercase;
+      }
+      :root :where(.wp-element-button, .wp-block-button__link) {
+        background-color: var(--wp--preset--color--contrast);
+        border-width: 0;
+        color: var(--wp--preset--color--base);
+        font-family: inherit;
+        font-size: var(--wp--preset--font-size--medium);
+        font-style: inherit;
+        font-weight: inherit;
+        letter-spacing: inherit;
+        line-height: inherit;
+        padding-top: 1rem;
+        padding-right: 2.25rem;
+        padding-bottom: 1rem;
+        padding-left: 2.25rem;
+        text-decoration: none;
+        text-transform: inherit;
+      }
+      :root :where(.wp-element-button:hover, .wp-block-button__link:hover) {
+        background-color: color-mix(
+          in srgb,
+          var(--wp--preset--color--contrast) 85%,
+          transparent
+        );
+        border-color: transparent;
+        color: var(--wp--preset--color--base);
+      }
+      :root :where(.wp-element-button:focus, .wp-block-button__link:focus) {
+        outline-color: var(--wp--preset--color--accent-4);
+        outline-offset: 2px;
+      }
+      :root
+        :where(.wp-element-caption, .wp-block-audio figcaption, .wp-block-embed
+          figcaption, .wp-block-gallery figcaption, .wp-block-image
+          figcaption, .wp-block-table figcaption, .wp-block-video figcaption) {
+        font-size: var(--wp--preset--font-size--small);
+        line-height: 1.4;
+      }
+      .has-black-color {
+        color: var(--wp--preset--color--black) !important;
+      }
+      .has-cyan-bluish-gray-color {
+        color: var(--wp--preset--color--cyan-bluish-gray) !important;
+      }
+      .has-white-color {
+        color: var(--wp--preset--color--white) !important;
+      }
+      .has-pale-pink-color {
+        color: var(--wp--preset--color--pale-pink) !important;
+      }
+      .has-vivid-red-color {
+        color: var(--wp--preset--color--vivid-red) !important;
+      }
+      .has-luminous-vivid-orange-color {
+        color: var(--wp--preset--color--luminous-vivid-orange) !important;
+      }
+      .has-luminous-vivid-amber-color {
+        color: var(--wp--preset--color--luminous-vivid-amber) !important;
+      }
+      .has-light-green-cyan-color {
+        color: var(--wp--preset--color--light-green-cyan) !important;
+      }
+      .has-vivid-green-cyan-color {
+        color: var(--wp--preset--color--vivid-green-cyan) !important;
+      }
+      .has-pale-cyan-blue-color {
+        color: var(--wp--preset--color--pale-cyan-blue) !important;
+      }
+      .has-vivid-cyan-blue-color {
+        color: var(--wp--preset--color--vivid-cyan-blue) !important;
+      }
+      .has-vivid-purple-color {
+        color: var(--wp--preset--color--vivid-purple) !important;
+      }
+      .has-base-color {
+        color: var(--wp--preset--color--base) !important;
+      }
+      .has-contrast-color {
+        color: var(--wp--preset--color--contrast) !important;
+      }
+      .has-accent-1-color {
+        color: var(--wp--preset--color--accent-1) !important;
+      }
+      .has-accent-2-color {
+        color: var(--wp--preset--color--accent-2) !important;
+      }
+      .has-accent-3-color {
+        color: var(--wp--preset--color--accent-3) !important;
+      }
+      .has-accent-4-color {
+        color: var(--wp--preset--color--accent-4) !important;
+      }
+      .has-accent-5-color {
+        color: var(--wp--preset--color--accent-5) !important;
+      }
+      .has-accent-6-color {
+        color: var(--wp--preset--color--accent-6) !important;
+      }
+      .has-black-background-color {
+        background-color: var(--wp--preset--color--black) !important;
+      }
+      .has-cyan-bluish-gray-background-color {
+        background-color: var(--wp--preset--color--cyan-bluish-gray) !important;
+      }
+      .has-white-background-color {
+        background-color: var(--wp--preset--color--white) !important;
+      }
+      .has-pale-pink-background-color {
+        background-color: var(--wp--preset--color--pale-pink) !important;
+      }
+      .has-vivid-red-background-color {
+        background-color: var(--wp--preset--color--vivid-red) !important;
+      }
+      .has-luminous-vivid-orange-background-color {
+        background-color: var(
+          --wp--preset--color--luminous-vivid-orange
+        ) !important;
+      }
+      .has-luminous-vivid-amber-background-color {
+        background-color: var(
+          --wp--preset--color--luminous-vivid-amber
+        ) !important;
+      }
+      .has-light-green-cyan-background-color {
+        background-color: var(--wp--preset--color--light-green-cyan) !important;
+      }
+      .has-vivid-green-cyan-background-color {
+        background-color: var(--wp--preset--color--vivid-green-cyan) !important;
+      }
+      .has-pale-cyan-blue-background-color {
+        background-color: var(--wp--preset--color--pale-cyan-blue) !important;
+      }
+      .has-vivid-cyan-blue-background-color {
+        background-color: var(--wp--preset--color--vivid-cyan-blue) !important;
+      }
+      .has-vivid-purple-background-color {
+        background-color: var(--wp--preset--color--vivid-purple) !important;
+      }
+      .has-base-background-color {
+        background-color: var(--wp--preset--color--base) !important;
+      }
+      .has-contrast-background-color {
+        background-color: var(--wp--preset--color--contrast) !important;
+      }
+      .has-accent-1-background-color {
+        background-color: var(--wp--preset--color--accent-1) !important;
+      }
+      .has-accent-2-background-color {
+        background-color: var(--wp--preset--color--accent-2) !important;
+      }
+      .has-accent-3-background-color {
+        background-color: var(--wp--preset--color--accent-3) !important;
+      }
+      .has-accent-4-background-color {
+        background-color: var(--wp--preset--color--accent-4) !important;
+      }
+      .has-accent-5-background-color {
+        background-color: var(--wp--preset--color--accent-5) !important;
+      }
+      .has-accent-6-background-color {
+        background-color: var(--wp--preset--color--accent-6) !important;
+      }
+      .has-black-border-color {
+        border-color: var(--wp--preset--color--black) !important;
+      }
+      .has-cyan-bluish-gray-border-color {
+        border-color: var(--wp--preset--color--cyan-bluish-gray) !important;
+      }
+      .has-white-border-color {
+        border-color: var(--wp--preset--color--white) !important;
+      }
+      .has-pale-pink-border-color {
+        border-color: var(--wp--preset--color--pale-pink) !important;
+      }
+      .has-vivid-red-border-color {
+        border-color: var(--wp--preset--color--vivid-red) !important;
+      }
+      .has-luminous-vivid-orange-border-color {
+        border-color: var(
+          --wp--preset--color--luminous-vivid-orange
+        ) !important;
+      }
+      .has-luminous-vivid-amber-border-color {
+        border-color: var(--wp--preset--color--luminous-vivid-amber) !important;
+      }
+      .has-light-green-cyan-border-color {
+        border-color: var(--wp--preset--color--light-green-cyan) !important;
+      }
+      .has-vivid-green-cyan-border-color {
+        border-color: var(--wp--preset--color--vivid-green-cyan) !important;
+      }
+      .has-pale-cyan-blue-border-color {
+        border-color: var(--wp--preset--color--pale-cyan-blue) !important;
+      }
+      .has-vivid-cyan-blue-border-color {
+        border-color: var(--wp--preset--color--vivid-cyan-blue) !important;
+      }
+      .has-vivid-purple-border-color {
+        border-color: var(--wp--preset--color--vivid-purple) !important;
+      }
+      .has-base-border-color {
+        border-color: var(--wp--preset--color--base) !important;
+      }
+      .has-contrast-border-color {
+        border-color: var(--wp--preset--color--contrast) !important;
+      }
+      .has-accent-1-border-color {
+        border-color: var(--wp--preset--color--accent-1) !important;
+      }
+      .has-accent-2-border-color {
+        border-color: var(--wp--preset--color--accent-2) !important;
+      }
+      .has-accent-3-border-color {
+        border-color: var(--wp--preset--color--accent-3) !important;
+      }
+      .has-accent-4-border-color {
+        border-color: var(--wp--preset--color--accent-4) !important;
+      }
+      .has-accent-5-border-color {
+        border-color: var(--wp--preset--color--accent-5) !important;
+      }
+      .has-accent-6-border-color {
+        border-color: var(--wp--preset--color--accent-6) !important;
+      }
+      .has-vivid-cyan-blue-to-vivid-purple-gradient-background {
+        background: var(
+          --wp--preset--gradient--vivid-cyan-blue-to-vivid-purple
+        ) !important;
+      }
+      .has-light-green-cyan-to-vivid-green-cyan-gradient-background {
+        background: var(
+          --wp--preset--gradient--light-green-cyan-to-vivid-green-cyan
+        ) !important;
+      }
+      .has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background {
+        background: var(
+          --wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange
+        ) !important;
+      }
+      .has-luminous-vivid-orange-to-vivid-red-gradient-background {
+        background: var(
+          --wp--preset--gradient--luminous-vivid-orange-to-vivid-red
+        ) !important;
+      }
+      .has-very-light-gray-to-cyan-bluish-gray-gradient-background {
+        background: var(
+          --wp--preset--gradient--very-light-gray-to-cyan-bluish-gray
+        ) !important;
+      }
+      .has-cool-to-warm-spectrum-gradient-background {
+        background: var(
+          --wp--preset--gradient--cool-to-warm-spectrum
+        ) !important;
+      }
+      .has-blush-light-purple-gradient-background {
+        background: var(--wp--preset--gradient--blush-light-purple) !important;
+      }
+      .has-blush-bordeaux-gradient-background {
+        background: var(--wp--preset--gradient--blush-bordeaux) !important;
+      }
+      .has-luminous-dusk-gradient-background {
+        background: var(--wp--preset--gradient--luminous-dusk) !important;
+      }
+      .has-pale-ocean-gradient-background {
+        background: var(--wp--preset--gradient--pale-ocean) !important;
+      }
+      .has-electric-grass-gradient-background {
+        background: var(--wp--preset--gradient--electric-grass) !important;
+      }
+      .has-midnight-gradient-background {
+        background: var(--wp--preset--gradient--midnight) !important;
+      }
+      .has-small-font-size {
+        font-size: var(--wp--preset--font-size--small) !important;
+      }
+      .has-medium-font-size {
+        font-size: var(--wp--preset--font-size--medium) !important;
+      }
+      .has-large-font-size {
+        font-size: var(--wp--preset--font-size--large) !important;
+      }
+      .has-x-large-font-size {
+        font-size: var(--wp--preset--font-size--x-large) !important;
+      }
+      .has-xx-large-font-size {
+        font-size: var(--wp--preset--font-size--xx-large) !important;
+      }
+      .has-manrope-font-family {
+        font-family: var(--wp--preset--font-family--manrope) !important;
+      }
+      .has-fira-code-font-family {
+        font-family: var(--wp--preset--font-family--fira-code) !important;
+      }
+      /*# sourceURL=global-styles-inline-css */
+    </style>
+    <style id="wp-block-template-skip-link-inline-css">
+      .skip-link.screen-reader-text {
+        border: 0;
+        clip-path: inset(50%);
+        height: 1px;
+        margin: -1px;
+        overflow: hidden;
+        padding: 0;
+        position: absolute !important;
+        width: 1px;
+        word-wrap: normal !important;
+      }
+
+      .skip-link.screen-reader-text:focus {
+        background-color: #eee;
+        clip-path: none;
+        color: #444;
+        display: block;
+        font-size: 1em;
+        height: auto;
+        left: 5px;
+        line-height: normal;
+        padding: 15px 23px 14px;
+        text-decoration: none;
+        top: 5px;
+        width: auto;
+        z-index: 100000;
+      }
+      /*# sourceURL=wp-block-template-skip-link-inline-css */
+    </style>
+    <style id="twentytwentyfive-style-inline-css">
+      a {
+        text-decoration-thickness: 1px !important;
+        text-underline-offset: 0.1em;
+      }
+      :where(.wp-site-blocks :focus) {
+        outline-width: 2px;
+        outline-style: solid;
+      }
+      .wp-block-navigation
+        .wp-block-navigation-submenu
+        .wp-block-navigation-item:not(:last-child) {
+        margin-bottom: 3px;
+      }
+      .wp-block-navigation
+        .wp-block-navigation-item
+        .wp-block-navigation-item__content {
+        outline-offset: 4px;
+      }
+      .wp-block-navigation
+        .wp-block-navigation-item
+        ul.wp-block-navigation__submenu-container
+        .wp-block-navigation-item__content {
+        outline-offset: 0;
+      }
+      blockquote,
+      caption,
+      figcaption,
+      h1,
+      h2,
+      h3,
+      h4,
+      h5,
+      h6,
+      p {
+        text-wrap: pretty;
+      }
+      .more-link {
+        display: block;
+      }
+      :where(pre) {
+        overflow-x: auto;
+      }
+      /*# sourceURL=https://embrio.fun/wp-content/themes/twentytwentyfive/style.min.css */
+    </style>
+    <link
+      rel="stylesheet"
+      id="elementor-frontend-css"
+      href="https://embrio.fun/wp-content/plugins/elementor/assets/css/frontend-lite.min.css?ver=3.23.4"
+      media="all"
+    />
+    <link
+      rel="stylesheet"
+      id="swiper-css"
+      href="https://embrio.fun/wp-content/plugins/elementor/assets/lib/swiper/v8/css/swiper.min.css?ver=8.4.5"
+      media="all"
+    />
+    <link
+      rel="stylesheet"
+      id="elementor-post-7-css"
+      href="https://embrio.fun/wp-content/uploads/elementor/css/post-7.css?ver=1768189938"
+      media="all"
+    />
+    <link
+      rel="stylesheet"
+      id="elementor-pro-css"
+      href="https://embrio.fun/wp-content/plugins/elementor-pro/assets/css/frontend-lite.min.css?ver=3.23.3"
+      media="all"
+    />
+    <link
+      rel="stylesheet"
+      id="elementor-global-css"
+      href="https://embrio.fun/wp-content/uploads/elementor/css/global.css?ver=1768189938"
+      media="all"
+    />
+    <link
+      rel="stylesheet"
+      id="elementor-post-8-css"
+      href="https://embrio.fun/wp-content/uploads/elementor/css/post-8.css?ver=1768190856"
+      media="all"
+    />
+    <link
+      rel="stylesheet"
+      id="google-fonts-1-css"
+      href="https://fonts.googleapis.com/css?family=Roboto%3A100%2C100italic%2C200%2C200italic%2C300%2C300italic%2C400%2C400italic%2C500%2C500italic%2C600%2C600italic%2C700%2C700italic%2C800%2C800italic%2C900%2C900italic%7CRoboto+Slab%3A100%2C100italic%2C200%2C200italic%2C300%2C300italic%2C400%2C400italic%2C500%2C500italic%2C600%2C600italic%2C700%2C700italic%2C800%2C800italic%2C900%2C900italic%7CPatrick+Hand%3A100%2C100italic%2C200%2C200italic%2C300%2C300italic%2C400%2C400italic%2C500%2C500italic%2C600%2C600italic%2C700%2C700italic%2C800%2C800italic%2C900%2C900italic&#038;display=swap&#038;ver=6.9"
+      media="all"
+    />
+    <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin />
+    <link
+      rel="https://api.w.org/"
+      href="https://embrio.fun/index.php/wp-json/"
+    />
+    <link
+      rel="alternate"
+      title="JSON"
+      type="application/json"
+      href="https://embrio.fun/index.php/wp-json/wp/v2/pages/8"
+    />
+    <link
+      rel="EditURI"
+      type="application/rsd+xml"
+      title="RSD"
+      href="https://embrio.fun/xmlrpc.php?rsd"
+    />
+    <meta name="generator" content="WordPress 6.9" />
+    <link rel="canonical" href="https://embrio.fun/" />
+    <link rel="shortlink" href="https://embrio.fun/" />
+    <meta
+      name="generator"
+      content="Elementor 3.23.4; features: e_optimized_css_loading, e_font_icon_svg, additional_custom_breakpoints, e_optimized_control_loading, e_lazyload, e_element_cache; settings: css_print_method-external, google_font-enabled, font_display-swap"
+    />
+    <style>
+      .e-con.e-parent:nth-of-type(n + 4):not(.e-lazyloaded):not(.e-no-lazyload),
+      .e-con.e-parent:nth-of-type(n + 4):not(.e-lazyloaded):not(.e-no-lazyload)
+        * {
+        background-image: none !important;
+      }
+      @media screen and (max-height: 1024px) {
+        .e-con.e-parent:nth-of-type(n
+            + 3):not(.e-lazyloaded):not(.e-no-lazyload),
+        .e-con.e-parent:nth-of-type(n
+            + 3):not(.e-lazyloaded):not(.e-no-lazyload)
+          * {
+          background-image: none !important;
+        }
+      }
+      @media screen and (max-height: 640px) {
+        .e-con.e-parent:nth-of-type(n
+            + 2):not(.e-lazyloaded):not(.e-no-lazyload),
+        .e-con.e-parent:nth-of-type(n
+            + 2):not(.e-lazyloaded):not(.e-no-lazyload)
+          * {
+          background-image: none !important;
+        }
+      }
+    </style>
+    <style class="wp-fonts-local">
+      @font-face {
+        font-family: Manrope;
+        font-style: normal;
+        font-weight: 200 800;
+        font-display: fallback;
+        src: url("https://embrio.fun/wp-content/themes/twentytwentyfive/assets/fonts/manrope/Manrope-VariableFont_wght.woff2")
+          format("woff2");
+      }
+      @font-face {
+        font-family: "Fira Code";
+        font-style: normal;
+        font-weight: 300 700;
+        font-display: fallback;
+        src: url("https://embrio.fun/wp-content/themes/twentytwentyfive/assets/fonts/fira-code/FiraCode-VariableFont_wght.woff2")
+          format("woff2");
+      }
+    </style>
+    <link
+      rel="icon"
+      href="https://embrio.fun/wp-content/uploads/2026/01/cropped-EMBRIO-02-32x32.png"
+      sizes="32x32"
+    />
+    <link
+      rel="icon"
+      href="https://embrio.fun/wp-content/uploads/2026/01/cropped-EMBRIO-02-192x192.png"
+      sizes="192x192"
+    />
+    <link
+      rel="apple-touch-icon"
+      href="https://embrio.fun/wp-content/uploads/2026/01/cropped-EMBRIO-02-180x180.png"
+    />
+    <meta
+      name="msapplication-TileImage"
+      content="https://embrio.fun/wp-content/uploads/2026/01/cropped-EMBRIO-02-270x270.png"
+    />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+    />
+  </head>
+  <body
+    class="home wp-singular page-template page-template-elementor_canvas page page-id-8 wp-embed-responsive wp-theme-twentytwentyfive elementor-default elementor-template-canvas elementor-kit-7 elementor-page elementor-page-8"
+  >
+    <div
+      data-elementor-type="wp-post"
+      data-elementor-id="8"
+      class="elementor elementor-8"
+      data-elementor-post-type="page"
+    >
+      <div
+        class="elementor-element elementor-element-8cfe7e0 e-flex e-con-boxed e-con e-parent"
+        data-id="8cfe7e0"
+        data-element_type="container"
+        id="home"
+        data-settings='{"background_background":"classic"}'
+      >
+        <div class="e-con-inner">
+          <div
+            class="elementor-element elementor-element-545a758 e-con-full e-flex e-con e-child"
+            data-id="545a758"
+            data-element_type="container"
+          >
+            <div
+              class="elementor-element elementor-element-abbcb1c elementor-widget elementor-widget-html"
+              data-id="abbcb1c"
+              data-element_type="widget"
+              data-widget_type="html.default"
+            >
+              <div class="elementor-widget-container">
+                <!-- GOOGLE FONT -->
+                <link
+                  href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap"
+                  rel="stylesheet"
+                />
+
+                <nav class="embryo-navbar">
+                  <div class="nav-inner">
+                    <!-- LEFT : LOGO -->
+                    <div class="nav-logo">EMBRIO</div>
+
+                    <!-- CENTER : MENU -->
+                    <div class="nav-menu">
+                      <a href="#home">Home</a>
+                      <a href="#about">About</a>
+                      <a href="#draw">Draw</a>
+                      <a href="#community">Community</a>
+                    </div>
+
+                    <!-- RIGHT : COPY CA -->
+                    <button
+                      class="nav-ca"
+                      onclick="copyCA()"
+                      aria-label="Copy Contract Address"
+                    >
+                      <span class="ca-label">$EMBRIO :</span>
+                      <span class="ca-text" id="caText">
+                        0xComingSoon
+                      </span>
+                    </button>
+                  </div>
+                </nav>
+
+                <style>
+                  /* === NAVBAR BASE === */
+                  .embryo-navbar {
+                    position: fixed;
+                    top: 0;
+                    left: 0;
+                    width: 100%;
+                    background: #000;
+                    border-bottom: 3px solid #1c7dff;
+                    box-shadow: 0 4px 0 #1c7dff;
+                    z-index: 9999;
+                    font-family: "Patrick Hand", cursive;
+                  }
+
+                  .nav-inner {
+                    max-width: 1300px;
+                    margin: auto;
+                    padding: 22px 20px;
+                    display: flex;
+                    align-items: center;
+                    justify-content: space-between;
+                    gap: 20px;
+                  }
+
+                  /* === LOGO === */
+                  .nav-logo {
+                    color: #1c7dff;
+                    font-size: 26px;
+                    letter-spacing: 2px;
+                    cursor: pointer;
+                    flex-shrink: 0;
+                  }
+
+                  /* === MENU === */
+                  .nav-menu {
+                    display: flex;
+                    gap: 28px;
+                  }
+
+                  .nav-menu a {
+                    color: #1c7dff;
+                    text-decoration: none;
+                    font-size: 18px;
+                    position: relative;
+                  }
+
+                  .nav-menu a::after {
+                    content: "";
+                    position: absolute;
+                    bottom: -4px;
+                    left: 0;
+                    width: 0;
+                    height: 2px;
+                    background: #1c7dff;
+                    transition: width 0.2s ease;
+                  }
+
+                  .nav-menu a:hover::after {
+                    width: 100%;
+                  }
+
+                  /* === COPY CA BUTTON === */
+                  .nav-ca {
+                    display: flex;
+                    align-items: flex-start;
+                    gap: 8px;
+                    background: #000;
+                    color: #1c7dff;
+                    border: 3px solid #1c7dff;
+                    border-radius: 22px;
+                    padding: 10px 16px;
+                    cursor: pointer;
+                    box-shadow: 3px 3px 0 #1c7dff;
+                    font-family: "Patrick Hand", cursive;
+                    transition: transform 0.15s ease, box-shadow 0.15s ease,
+                      background 0.15s ease;
+                    text-align: left;
+                    max-width: 520px;
+                  }
+
+                  /* FULL CA — NO CUT */
+                  .ca-label {
+                    font-weight: bold;
+                    white-space: nowrap;
+                  }
+
+                  .ca-text {
+                    font-size: 14px;
+                    word-break: break-all;
+                    line-height: 1.3;
+                  }
+
+                  /* HOVER / ACTIVE */
+                  .nav-ca:hover {
+                    background: #1c7dff;
+                    color: #000;
+                    transform: translate(-2px, -2px) rotate(-1deg);
+                    box-shadow: 6px 6px 0 #1c7dff;
+                  }
+
+                  .nav-ca:active {
+                    transform: translate(1px, 1px);
+                    box-shadow: 1px 1px 0 #1c7dff;
+                  }
+
+                  /* === RESPONSIVE === */
+                  @media (max-width: 900px) {
+                    .nav-menu {
+                      display: none;
+                    }
+
+                    .nav-inner {
+                      flex-wrap: wrap;
+                    }
+
+                    .nav-ca {
+                      max-width: 100%;
+                    }
+                  }
+                </style>
+
+                <script>
+                  function copyCA() {
+                    const ca = document.getElementById("caText").innerText;
+                    navigator.clipboard.writeText(ca).then(() => {
+                      const btn = document.querySelector(".nav-ca");
+                      const original = btn.innerHTML;
+
+                      btn.innerHTML = "✓ COPIED";
+                      setTimeout(() => {
+                        btn.innerHTML = original;
+                      }, 1200);
+                    });
+                  }
+                </script>
+              </div>
+            </div>
+          </div>
+          <div
+            class="elementor-element elementor-element-addef4f elementor-widget elementor-widget-spacer"
+            data-id="addef4f"
+            data-element_type="widget"
+            data-widget_type="spacer.default"
+          >
+            <div class="elementor-widget-container">
+              <style>
+                /*! elementor - v3.23.0 - 05-08-2024 */
+                .elementor-column .elementor-spacer-inner {
+                  height: var(--spacer-size);
+                }
+                .e-con {
+                  --container-widget-width: 100%;
+                }
+                .e-con-inner > .elementor-widget-spacer,
+                .e-con > .elementor-widget-spacer {
+                  width: var(--container-widget-width, var(--spacer-size));
+                  --align-self: var(--container-widget-align-self, initial);
+                  --flex-shrink: 0;
+                }
+                .e-con-inner
+                  > .elementor-widget-spacer
+                  > .elementor-widget-container,
+                .e-con
+                  > .elementor-widget-spacer
+                  > .elementor-widget-container {
+                  height: 100%;
+                  width: 100%;
+                }
+                .e-con-inner
+                  > .elementor-widget-spacer
+                  > .elementor-widget-container
+                  > .elementor-spacer,
+                .e-con
+                  > .elementor-widget-spacer
+                  > .elementor-widget-container
+                  > .elementor-spacer {
+                  height: 100%;
+                }
+                .e-con-inner
+                  > .elementor-widget-spacer
+                  > .elementor-widget-container
+                  > .elementor-spacer
+                  > .elementor-spacer-inner,
+                .e-con
+                  > .elementor-widget-spacer
+                  > .elementor-widget-container
+                  > .elementor-spacer
+                  > .elementor-spacer-inner {
+                  height: var(--container-widget-height, var(--spacer-size));
+                }
+                .e-con-inner > .elementor-widget-spacer.elementor-widget-empty,
+                .e-con > .elementor-widget-spacer.elementor-widget-empty {
+                  position: relative;
+                  min-height: 22px;
+                  min-width: 22px;
+                }
+                .e-con-inner
+                  > .elementor-widget-spacer.elementor-widget-empty
+                  .elementor-widget-empty-icon,
+                .e-con
+                  > .elementor-widget-spacer.elementor-widget-empty
+                  .elementor-widget-empty-icon {
+                  position: absolute;
+                  top: 0;
+                  bottom: 0;
+                  left: 0;
+                  right: 0;
+                  margin: auto;
+                  padding: 0;
+                  width: 22px;
+                  height: 22px;
+                }
+              </style>
+              <div class="elementor-spacer">
+                <div class="elementor-spacer-inner"></div>
+              </div>
+            </div>
+          </div>
+          <div
+            class="elementor-element elementor-element-d638933 elementor-widget elementor-widget-html"
+            data-id="d638933"
+            data-element_type="widget"
+            data-widget_type="html.default"
+          >
+            <div class="elementor-widget-container">
+              <canvas id="embryo-particles"></canvas>
+
+              <style>
+                #embryo-particles {
+                  position: fixed;
+                  inset: 0;
+                  width: 100vw;
+                  height: 100vh;
+                  pointer-events: none;
+                  z-index: 2; /* di belakang semua section */
+                }
+              </style>
+
+              <script>
+                const canvas = document.getElementById("embryo-particles");
+                const ctx = canvas.getContext("2d");
+
+                function resize() {
+                  canvas.width = window.innerWidth;
+                  canvas.height = window.innerHeight;
+                }
+                window.addEventListener("resize", resize);
+                resize();
+
+                const COLOR = "#1C7DFF";
+                const COUNT = Math.floor(
+                  (window.innerWidth * window.innerHeight) / 25000
+                );
+
+                const particles = Array.from({ length: COUNT }, () => spawn());
+
+                function spawn() {
+                  return {
+                    x: Math.random() * canvas.width,
+                    y: canvas.height + Math.random() * canvas.height,
+                    r: 2 + Math.random() * 2.5, // head size
+                    len: 12 + Math.random() * 18, // tail length
+                    vy: 0.4 + Math.random() * 0.9, // swim up
+                    sway: Math.random() * Math.PI * 2,
+                    swaySpeed: 0.02 + Math.random() * 0.03,
+                    alpha: 0.25 + Math.random() * 0.35, // fade
+                  };
+                }
+
+                function draw(p) {
+                  // head
+                  ctx.beginPath();
+                  ctx.fillStyle = hexToRgba(COLOR, p.alpha);
+                  ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+                  ctx.fill();
+
+                  // tail (wiggle)
+                  ctx.strokeStyle = hexToRgba(COLOR, p.alpha * 0.8);
+                  ctx.lineWidth = 1.4;
+                  ctx.beginPath();
+                  ctx.moveTo(p.x, p.y);
+                  const wiggle = Math.sin(p.sway) * 6;
+                  ctx.quadraticCurveTo(
+                    p.x + wiggle,
+                    p.y + p.len * 0.5,
+                    p.x - wiggle,
+                    p.y + p.len
+                  );
+                  ctx.stroke();
+                }
+
+                function update(p) {
+                  p.sway += p.swaySpeed;
+                  p.x += Math.sin(p.sway) * 0.3; // gentle swim
+                  p.y -= p.vy;
+
+                  if (p.y + p.len < -20) {
+                    Object.assign(p, spawn());
+                  }
+                }
+
+                function hexToRgba(hex, a) {
+                  const h = hex.replace("#", "");
+                  const r = parseInt(h.substring(0, 2), 16);
+                  const g = parseInt(h.substring(2, 4), 16);
+                  const b = parseInt(h.substring(4, 6), 16);
+                  return `rgba(${r},${g},${b},${a})`;
+                }
+
+                function loop() {
+                  ctx.clearRect(0, 0, canvas.width, canvas.height);
+                  particles.forEach((p) => {
+                    update(p);
+                    draw(p);
+                  });
+                  requestAnimationFrame(loop);
+                }
+                loop();
+              </script>
+            </div>
+          </div>
+          <div
+            class="elementor-element elementor-element-94a74b9 e-con-full e-flex e-con e-child"
+            data-id="94a74b9"
+            data-element_type="container"
+          >
+            <div
+              class="elementor-element elementor-element-82027df e-con-full e-flex e-con e-child"
+              data-id="82027df"
+              data-element_type="container"
+            >
+              <div
+                class="elementor-element elementor-element-00efa9c elementor-widget elementor-widget-heading"
+                data-id="00efa9c"
+                data-element_type="widget"
+                data-widget_type="heading.default"
+              >
+                <div class="elementor-widget-container">
+                  <style>
+                    /*! elementor - v3.23.0 - 05-08-2024 */
+                    .elementor-heading-title {
+                      padding: 0;
+                      margin: 0;
+                      line-height: 1;
+                    }
+                    .elementor-widget-heading
+                      .elementor-heading-title[class*="elementor-size-"]
+                      > a {
+                      color: inherit;
+                      font-size: inherit;
+                      line-height: inherit;
+                    }
+                    .elementor-widget-heading
+                      .elementor-heading-title.elementor-size-small {
+                      font-size: 15px;
+                    }
+                    .elementor-widget-heading
+                      .elementor-heading-title.elementor-size-medium {
+                      font-size: 19px;
+                    }
+                    .elementor-widget-heading
+                      .elementor-heading-title.elementor-size-large {
+                      font-size: 29px;
+                    }
+                    .elementor-widget-heading
+                      .elementor-heading-title.elementor-size-xl {
+                      font-size: 39px;
+                    }
+                    .elementor-widget-heading
+                      .elementor-heading-title.elementor-size-xxl {
+                      font-size: 59px;
+                    }
+                  </style>
+                  <h2 class="elementor-heading-title elementor-size-default">
+                    Still forming.
+                  </h2>
+                </div>
+              </div>
+              <div
+                class="elementor-element elementor-element-920beb0 elementor-widget elementor-widget-image"
+                data-id="920beb0"
+                data-element_type="widget"
+                data-widget_type="image.default"
+              >
+                <div class="elementor-widget-container">
+                  <style>
+                    /*! elementor - v3.23.0 - 05-08-2024 */
+                    .elementor-widget-image {
+                      text-align: center;
+                    }
+                    .elementor-widget-image a {
+                      display: inline-block;
+                    }
+                    .elementor-widget-image a img[src$=".svg"] {
+                      width: 48px;
+                    }
+                    .elementor-widget-image img {
+                      vertical-align: middle;
+                      display: inline-block;
+                    }
+                  </style>
+                  <img
+                    fetchpriority="high"
+                    decoding="async"
+                    width="720"
+                    height="720"
+                    src="https://embrio.fun/wp-content/uploads/2026/01/EMBRIOBGBG-ezgif.com-video-to-gif-converter.gif"
+                    class="attachment-large size-large wp-image-21"
+                    alt=""
+                  />
+                </div>
+              </div>
+              <div
+                class="elementor-element elementor-element-5817b21 e-con-full e-flex e-con e-child"
+                data-id="5817b21"
+                data-element_type="container"
+                data-settings='{"background_background":"classic"}'
+              >
+                <div
+                  class="elementor-element elementor-element-5b2e82b elementor-shape-rounded elementor-grid-0 e-grid-align-center elementor-widget elementor-widget-social-icons"
+                  data-id="5b2e82b"
+                  data-element_type="widget"
+                  data-widget_type="social-icons.default"
+                >
+                  <div class="elementor-widget-container">
+                    <style>
+                      /*! elementor - v3.23.0 - 05-08-2024 */
+                      .elementor-widget-social-icons.elementor-grid-0
+                        .elementor-widget-container,
+                      .elementor-widget-social-icons.elementor-grid-mobile-0
+                        .elementor-widget-container,
+                      .elementor-widget-social-icons.elementor-grid-tablet-0
+                        .elementor-widget-container {
+                        line-height: 1;
+                        font-size: 0;
+                      }
+                      .elementor-widget-social-icons:not(.elementor-grid-0):not(.elementor-grid-tablet-0):not(.elementor-grid-mobile-0)
+                        .elementor-grid {
+                        display: inline-grid;
+                      }
+                      .elementor-widget-social-icons .elementor-grid {
+                        grid-column-gap: var(--grid-column-gap, 5px);
+                        grid-row-gap: var(--grid-row-gap, 5px);
+                        grid-template-columns: var(--grid-template-columns);
+                        justify-content: var(--justify-content, center);
+                        justify-items: var(--justify-content, center);
+                      }
+                      .elementor-icon.elementor-social-icon {
+                        font-size: var(--icon-size, 25px);
+                        line-height: var(--icon-size, 25px);
+                        width: calc(
+                          var(--icon-size, 25px) + 2 *
+                            var(--icon-padding, 0.5em)
+                        );
+                        height: calc(
+                          var(--icon-size, 25px) + 2 *
+                            var(--icon-padding, 0.5em)
+                        );
+                      }
+                      .elementor-social-icon {
+                        --e-social-icon-icon-color: #fff;
+                        display: inline-flex;
+                        background-color: #69727d;
+                        align-items: center;
+                        justify-content: center;
+                        text-align: center;
+                        cursor: pointer;
+                      }
+                      .elementor-social-icon i {
+                        color: var(--e-social-icon-icon-color);
+                      }
+                      .elementor-social-icon svg {
+                        fill: var(--e-social-icon-icon-color);
+                      }
+                      .elementor-social-icon:last-child {
+                        margin: 0;
+                      }
+                      .elementor-social-icon:hover {
+                        opacity: 0.9;
+                        color: #fff;
+                      }
+                      .elementor-social-icon-android {
+                        background-color: #a4c639;
+                      }
+                      .elementor-social-icon-apple {
+                        background-color: #999;
+                      }
+                      .elementor-social-icon-behance {
+                        background-color: #1769ff;
+                      }
+                      .elementor-social-icon-bitbucket {
+                        background-color: #205081;
+                      }
+                      .elementor-social-icon-codepen {
+                        background-color: #000;
+                      }
+                      .elementor-social-icon-delicious {
+                        background-color: #39f;
+                      }
+                      .elementor-social-icon-deviantart {
+                        background-color: #05cc47;
+                      }
+                      .elementor-social-icon-digg {
+                        background-color: #005be2;
+                      }
+                      .elementor-social-icon-dribbble {
+                        background-color: #ea4c89;
+                      }
+                      .elementor-social-icon-elementor {
+                        background-color: #d30c5c;
+                      }
+                      .elementor-social-icon-envelope {
+                        background-color: #ea4335;
+                      }
+                      .elementor-social-icon-facebook,
+                      .elementor-social-icon-facebook-f {
+                        background-color: #3b5998;
+                      }
+                      .elementor-social-icon-flickr {
+                        background-color: #0063dc;
+                      }
+                      .elementor-social-icon-foursquare {
+                        background-color: #2d5be3;
+                      }
+                      .elementor-social-icon-free-code-camp,
+                      .elementor-social-icon-freecodecamp {
+                        background-color: #006400;
+                      }
+                      .elementor-social-icon-github {
+                        background-color: #333;
+                      }
+                      .elementor-social-icon-gitlab {
+                        background-color: #e24329;
+                      }
+                      .elementor-social-icon-globe {
+                        background-color: #69727d;
+                      }
+                      .elementor-social-icon-google-plus,
+                      .elementor-social-icon-google-plus-g {
+                        background-color: #dd4b39;
+                      }
+                      .elementor-social-icon-houzz {
+                        background-color: #7ac142;
+                      }
+                      .elementor-social-icon-instagram {
+                        background-color: #262626;
+                      }
+                      .elementor-social-icon-jsfiddle {
+                        background-color: #487aa2;
+                      }
+                      .elementor-social-icon-link {
+                        background-color: #818a91;
+                      }
+                      .elementor-social-icon-linkedin,
+                      .elementor-social-icon-linkedin-in {
+                        background-color: #0077b5;
+                      }
+                      .elementor-social-icon-medium {
+                        background-color: #00ab6b;
+                      }
+                      .elementor-social-icon-meetup {
+                        background-color: #ec1c40;
+                      }
+                      .elementor-social-icon-mixcloud {
+                        background-color: #273a4b;
+                      }
+                      .elementor-social-icon-odnoklassniki {
+                        background-color: #f4731c;
+                      }
+                      .elementor-social-icon-pinterest {
+                        background-color: #bd081c;
+                      }
+                      .elementor-social-icon-product-hunt {
+                        background-color: #da552f;
+                      }
+                      .elementor-social-icon-reddit {
+                        background-color: #ff4500;
+                      }
+                      .elementor-social-icon-rss {
+                        background-color: #f26522;
+                      }
+                      .elementor-social-icon-shopping-cart {
+                        background-color: #4caf50;
+                      }
+                      .elementor-social-icon-skype {
+                        background-color: #00aff0;
+                      }
+                      .elementor-social-icon-slideshare {
+                        background-color: #0077b5;
+                      }
+                      .elementor-social-icon-snapchat {
+                        background-color: #fffc00;
+                      }
+                      .elementor-social-icon-soundcloud {
+                        background-color: #f80;
+                      }
+                      .elementor-social-icon-spotify {
+                        background-color: #2ebd59;
+                      }
+                      .elementor-social-icon-stack-overflow {
+                        background-color: #fe7a15;
+                      }
+                      .elementor-social-icon-steam {
+                        background-color: #00adee;
+                      }
+                      .elementor-social-icon-stumbleupon {
+                        background-color: #eb4924;
+                      }
+                      .elementor-social-icon-telegram {
+                        background-color: #2ca5e0;
+                      }
+                      .elementor-social-icon-threads {
+                        background-color: #000;
+                      }
+                      .elementor-social-icon-thumb-tack {
+                        background-color: #1aa1d8;
+                      }
+                      .elementor-social-icon-tripadvisor {
+                        background-color: #589442;
+                      }
+                      .elementor-social-icon-tumblr {
+                        background-color: #35465c;
+                      }
+                      .elementor-social-icon-twitch {
+                        background-color: #6441a5;
+                      }
+                      .elementor-social-icon-twitter {
+                        background-color: #1da1f2;
+                      }
+                      .elementor-social-icon-viber {
+                        background-color: #665cac;
+                      }
+                      .elementor-social-icon-vimeo {
+                        background-color: #1ab7ea;
+                      }
+                      .elementor-social-icon-vk {
+                        background-color: #45668e;
+                      }
+                      .elementor-social-icon-weibo {
+                        background-color: #dd2430;
+                      }
+                      .elementor-social-icon-weixin {
+                        background-color: #31a918;
+                      }
+                      .elementor-social-icon-whatsapp {
+                        background-color: #25d366;
+                      }
+                      .elementor-social-icon-wordpress {
+                        background-color: #21759b;
+                      }
+                      .elementor-social-icon-x-twitter {
+                        background-color: #000;
+                      }
+                      .elementor-social-icon-xing {
+                        background-color: #026466;
+                      }
+                      .elementor-social-icon-yelp {
+                        background-color: #af0606;
+                      }
+                      .elementor-social-icon-youtube {
+                        background-color: #cd201f;
+                      }
+                      .elementor-social-icon-500px {
+                        background-color: #0099e5;
+                      }
+                      .elementor-shape-rounded
+                        .elementor-icon.elementor-social-icon {
+                        border-radius: 10%;
+                      }
+                      .elementor-shape-circle
+                        .elementor-icon.elementor-social-icon {
+                        border-radius: 50%;
+                      }
+                    </style>
+                    <div class="elementor-social-icons-wrapper elementor-grid">
+                      <span class="elementor-grid-item">
+                        <a
+                          class="elementor-icon elementor-social-icon elementor-social-icon-x-twitter elementor-animation-hang elementor-repeater-item-f2ab879"
+                          href="https://x.com/growthembrioEth"
+                          target="_blank"
+                        >
+                          <span class="elementor-screen-only">X-twitter</span>
+                          <svg
+                            class="e-font-icon-svg e-fab-x-twitter"
+                            viewBox="0 0 512 512"
+                            xmlns="http://www.w3.org/2000/svg"
+                          >
+                            <path
+                              d="M389.2 48h70.6L305.6 224.2 487 464H345L233.7 318.6 106.5 464H35.8L200.7 275.5 26.8 48H172.4L272.9 180.9 389.2 48zM364.4 421.8h39.1L151.1 88h-42L364.4 421.8z"
+                            ></path>
+                          </svg>
+                        </a>
+                      </span>
+                      <span class="elementor-grid-item">
+                        <a
+                          class="elementor-icon elementor-social-icon elementor-social-icon-telegram-plane elementor-animation-hang elementor-repeater-item-93f3607"
+                          href="https://t.me/growthembrioEth"
+                          target="_blank"
+                        >
+                          <span class="elementor-screen-only"
+                            >Telegram-plane</span
+                          >
+                          <svg
+                            class="e-font-icon-svg e-fab-telegram-plane"
+                            viewBox="0 0 448 512"
+                            xmlns="http://www.w3.org/2000/svg"
+                          >
+                            <path
+                              d="M446.7 98.6l-67.6 318.8c-5.1 22.5-18.4 28.1-37.3 17.5l-103-75.9-49.7 47.8c-5.5 5.5-10.1 10.1-20.7 10.1l7.4-104.9 190.9-172.5c8.3-7.4-1.8-11.5-12.9-4.1L117.8 284 16.2 252.2c-22.1-6.9-22.5-22.1 4.6-32.7L418.2 66.4c18.4-6.9 34.5 4.1 28.5 32.2z"
+                            ></path>
+                          </svg>
+                        </a>
+                      </span>
+                    </div>
+                  </div>
+                </div>
+                <div
+                  class="elementor-element elementor-element-19bf8ef elementor-widget__width-initial elementor-widget elementor-widget-heading"
+                  data-id="19bf8ef"
+                  data-element_type="widget"
+                  data-widget_type="heading.default"
+                >
+                  <div class="elementor-widget-container">
+                    <h2 class="elementor-heading-title elementor-size-default">
+                      $EMBRIO
+                    </h2>
+                  </div>
+                </div>
+                <div
+                  class="elementor-element elementor-element-82acb01 elementor-shape-rounded elementor-grid-0 e-grid-align-center elementor-widget elementor-widget-social-icons"
+                  data-id="82acb01"
+                  data-element_type="widget"
+                  data-widget_type="social-icons.default"
+                >
+                  <div class="elementor-widget-container">
+                    <div class="elementor-social-icons-wrapper elementor-grid">
+                      <span class="elementor-grid-item">
+                        <a
+                          class="elementor-icon elementor-social-icon elementor-social-icon- elementor-animation-hang elementor-repeater-item-f2ab879"
+                          href="https://dexscreener.com/ethereum/0xComingSoon"
+                          target="_blank"
+                        >
+                          <span class="elementor-screen-only"></span>
+                          <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            xmlns:xlink="http://www.w3.org/1999/xlink"
+                            id="Layer_1"
+                            x="0px"
+                            y="0px"
+                            viewBox="0 0 500 500"
+                            style="enable-background: new 0 0 500 500"
+                            xml:space="preserve"
+                          >
+                            <style type="text/css">
+                              .st0 {
+                                fill-rule: evenodd;
+                                clip-rule: evenodd;
+                              }
+                            </style>
+                            <path
+                              class="st0"
+                              d="M292.5,179.2c15.1-7.5,34.4-18.6,53.6-33.8c4.1,8.4,4.5,15.8,2.4,21.7c-1.5,4.2-4.3,7.8-8,10.7 c-4,3.1-9,5.4-14.4,6.6C315.8,186.9,303.6,185.5,292.5,179.2 M295.2,256.5l20,11.6c-40.9,22.9-52,65.5-65.2,106.9 c-13.2-41.4-24.3-84-65.2-106.9l20-11.6c4-1.5,6.5-5.4,6.3-9.6c-1.8-38.8,8.6-56,22.8-66.7c5.1-3.9,10.6-5.8,16.1-5.8 s11,1.9,16.1,5.8c14.1,10.8,24.6,27.9,22.8,66.7C288.6,251.1,291.2,255,295.2,256.5L295.2,256.5L295.2,256.5z M250,3.1 c23.1,0.6,46.3,5.1,66.5,13.8c13.9,6.1,27,14.1,38.7,23.6c5.3,4.3,9.7,8.5,14.5,13.3c13,0.5,32-14,40.9-27.5 C395.4,76.2,326,135,278,157.5l0,0c-8.6-6.6-18.3-9.9-28-9.9s-19.4,3.3-28,9.9c0,0,0,0-0.1,0C173.9,135,104.6,76.2,89.4,26.4 c8.8,13.5,27.8,28,40.9,27.5c4.8-4.8,9.2-9,14.5-13.3C156.6,31,169.6,23,183.5,17C203.7,8.3,226.9,3.8,250,3.1 M207.4,179.2 c-15.1-7.5-34.4-18.6-53.6-33.9c-4.1,8.4-4.5,15.8-2.4,21.7c1.5,4.2,4.3,7.8,7.9,10.7c4,3.1,8.9,5.4,14.4,6.6 C184.2,186.9,196.4,185.5,207.4,179.2"
+                            ></path>
+                            <path
+                              class="st0"
+                              d="M367.3,126.8c10.6-10.7,20-22.5,27.5-33.1l3.8,7.2c12.3,24.6,18.7,49.1,18.7,76.6v43.7l0.2,22.7 c0.9,55.6,12.9,111.9,40.2,163.5l-57.1-46l-40.4,65.5L317.8,387L250,497l-67.8-110l-42.4,39.9l-40.4-65.5l-57.1,46 c27.3-51.5,39.3-107.8,40.2-163.5l0.2-22.7v-43.7c0-27.6,6.4-52,18.7-76.6l3.8-7.2c7.5,10.6,16.9,22.4,27.5,33.1l-3.3,6.9 c-6.4,13.4-8.6,28.3-3.6,42.5c3.2,9.1,9.1,17,16.7,23c7.4,5.8,16.1,9.7,25.3,11.8c6,1.3,12,1.9,18.1,1.7c-1.4,8-2,16.2-2.1,24.7 l-53.8,31l41.5,23.3c3.3,1.9,6.5,4,9.4,6.4c34.2,30.8,54.8,121.7,69,166.1c14.1-44.4,34.7-135.4,69-166.1c3-2.4,6.1-4.5,9.5-6.4 l41.5-23.3l-53.8-31.1c0-8.4-0.6-16.7-2.1-24.7c6,0.2,12.1-0.4,18.1-1.7c9.1-2.1,17.9-6,25.3-11.8c7.6-6,13.5-13.8,16.7-23 c5-14.2,2.9-29.1-3.5-42.5L367.3,126.8L367.3,126.8L367.3,126.8z"
+                            ></path>
+                          </svg>
+                        </a>
+                      </span>
+                      <span class="elementor-grid-item">
+                        <a
+                          class="elementor-icon elementor-social-icon elementor-social-icon- elementor-animation-hang elementor-repeater-item-93f3607"
+                          href="https://app.uniswap.org/swap?inputCurrency=ETH&outputCurrency=0xcomingsoon"
+                          target="_blank"
+                        >
+                          <span class="elementor-screen-only"></span>
+                            <svg xmlns="http://www.w3.org/2000/svg" id="Layer_1" data-name="Layer 1" viewBox="0 0 437.25 503.61"><defs><style>.cls-1,.cls-2{fill:#000000;}.cls-2{fill-rule:evenodd;}</style></defs><title>uniswap-uni</title><path class="cls-1" d="M171.43,114.54c-5.45-.78-5.71-1-3.12-1.3,4.94-.78,16.37.26,24.42,2.08,18.7,4.41,35.58,15.84,53.5,35.84l4.68,5.46,6.75-1c28.83-4.68,58.44-1,83.11,10.39,6.76,3.11,17.41,9.35,18.7,10.9.52.52,1.3,3.9,1.82,7.28,1.82,12.2,1,21.29-2.85,28.31-2.08,3.89-2.08,4.93-.78,8.31a7.79,7.79,0,0,0,7,4.41c6.23,0,12.73-9.87,15.84-23.63l1.3-5.46,2.34,2.6c13.24,14.81,23.63,35.32,25.19,49.87l.52,3.89-2.34-3.37c-3.89-6-7.53-9.87-12.46-13.25-8.83-6-18.18-7.79-42.86-9.09-22.33-1.3-35.06-3.11-47.53-7.27-21.3-7-32.2-16.1-57.4-49.61-11.17-14.8-18.18-22.85-25.19-29.61C206.75,125.45,191.43,117.66,171.43,114.54Z"/><path class="cls-1" d="M364.93,147.53c.52-9.87,1.82-16.37,4.67-22.34,1-2.34,2.08-4.42,2.34-4.42s-.26,1.82-1,3.9c-2.08,5.71-2.34,13.76-1,22.86,1.82,11.68,2.6,13.24,15.07,26,5.71,6,12.46,13.5,15.06,16.62l4.42,5.71L400,191.68c-5.45-5.2-17.92-15.07-20.78-16.36-1.81-1-2.07-1-3.37.26-1,1-1.3,2.59-1.3,10.12-.26,11.69-1.82,19-5.72,26.5-2.07,3.89-2.33,3.11-.52-1.3,1.3-3.38,1.56-4.94,1.56-16.1,0-22.6-2.59-28.06-18.44-37.15-3.89-2.33-10.65-5.71-14.54-7.53a57.93,57.93,0,0,1-7-3.37c.51-.52,15.84,3.89,21.81,6.49,9.09,3.64,10.65,3.89,11.69,3.64C364.15,156.1,364.67,154,364.93,147.53Z"/><path class="cls-1" d="M182.08,186.22c-10.91-15.06-17.92-38.44-16.36-55.84l.52-5.45,2.59.52a60.93,60.93,0,0,1,16.63,6.23c10.39,6.24,15.06,14.81,19.48,36.1,1.29,6.24,3.11,13.51,3.89,15.85,1.3,3.89,6.24,13,10.39,18.7,2.86,4.15,1,6.23-5.45,5.71C203.9,207,190.65,197.91,182.08,186.22Z"/><path class="cls-1" d="M351.68,299.21c-51.42-20.78-69.6-38.7-69.6-69.09,0-4.42.25-8.05.25-8.05a49.86,49.86,0,0,1,4.42,3.37c10.39,8.31,22.08,11.95,54.54,16.63,19,2.85,29.87,4.93,39.74,8.31,31.43,10.39,50.91,31.68,55.58,60.51,1.3,8.31.52,24.16-1.56,32.47-1.81,6.49-7,18.44-8.31,18.7-.26,0-.78-1.3-.78-3.38-.52-10.91-6-21.29-15.06-29.35C400,320,386,313,351.68,299.21Z"/><path class="cls-1" d="M315.32,307.78a61.45,61.45,0,0,0-2.6-10.91l-1.3-3.9,2.34,2.86c3.38,3.9,6,8.57,8.31,15.06,1.82,4.94,1.82,6.5,1.82,14.55,0,7.79-.26,9.61-1.82,14a46.86,46.86,0,0,1-10.91,17.41c-9.35,9.61-21.55,14.8-39,17.14-3.12.26-11.95,1-19.74,1.56-19.48,1-32.47,3.11-44.16,7.27-1.56.52-3.11,1-3.37.78-.52-.52,7.53-5.2,14-8.31,9.09-4.42,18.44-6.76,39-10.39,10.13-1.56,20.52-3.64,23.12-4.68C306.75,352.19,319.48,332.19,315.32,307.78Z"/><path class="cls-1" d="M339,349.59q-10.14-22.2-4.68-42.07c.52-1.3,1-2.6,1.56-2.6a11.07,11.07,0,0,1,3.63,1.82c3.12,2.08,9.61,5.71,26.24,14.8,21,11.43,33,20.26,41.29,30.39,7.28,8.83,11.69,19,13.77,31.43,1.3,7,.52,23.89-1.3,30.9-5.71,22.08-18.7,39.74-37.66,49.87a36.28,36.28,0,0,1-5.45,2.6c-.26,0,.78-2.6,2.33-5.71,6.24-13.25,7-26,2.34-40.26-2.86-8.83-8.83-19.48-20.78-37.4C346,362.58,342.59,357.12,339,349.59Z"/><path class="cls-1" d="M145.46,429.07c19.22-16.1,42.85-27.53,64.67-31.17,9.35-1.56,24.93-1,33.51,1.3,13.76,3.64,26.23,11.43,32.72,21,6.23,9.35,9.09,17.4,11.95,35.32,1,7,2.34,14.29,2.6,15.84,2.07,9.36,6.23,16.63,11.42,20.52,8.06,6,22.08,6.24,35.85,1,2.33-.78,4.41-1.56,4.41-1.3.52.52-6.49,5.2-11.17,7.54a36.81,36.81,0,0,1-18.7,4.41c-12.46,0-23.11-6.49-31.68-19.48-1.82-2.6-5.46-10.13-8.57-17.14-9.1-21-13.77-27.27-24.42-34.28-9.35-6-21.3-7.28-30.39-2.86-11.94,5.71-15.06,21-6.75,30.39,3.38,3.89,9.61,7,14.8,7.79a15.86,15.86,0,0,0,17.93-15.85c0-6.23-2.34-9.86-8.58-12.72-8.31-3.64-17.4.52-17.14,8.57,0,3.38,1.56,5.45,4.94,7,2.08,1,2.08,1,.52.78-7.54-1.56-9.35-10.91-3.38-16.88,7.27-7.27,22.6-4.16,27.79,6,2.08,4.16,2.34,12.47.52,17.66C243.9,474,231.43,480,218.7,476.6c-8.57-2.34-12.21-4.68-22.59-15.32-18.19-18.7-25.2-22.34-51.17-26.24l-4.94-.78Z"/><path class="cls-2" d="M8.84,11.17C69.36,84.67,162.6,199,167.28,205.18c3.89,5.2,2.33,10.13-4.16,13.77-3.64,2.08-11.17,4.16-14.8,4.16a18.74,18.74,0,0,1-12.47-5.46c-2.34-2.34-12.47-17.14-35.32-52.72-17.41-27.27-32.21-49.87-32.47-50.13-1-.52-1-.52,30.65,56.1,20,35.58,26.49,48.31,26.49,49.87,0,3.37-1,5.19-5.19,9.87-7,7.79-10.13,16.62-12.47,35.06-2.6,20.52-9.61,35.06-29.61,59.74C66.24,340,64.42,342.58,61.57,348.55c-3.64,7.28-4.68,11.43-5.2,20.78-.52,9.87.52,16.11,3.38,25.46,2.6,8.31,5.45,13.76,12.47,24.41,6,9.35,9.61,16.36,9.61,19,0,2.08.52,2.08,9.87,0,22.33-5.19,40.77-14,50.9-24.93,6.24-6.76,7.79-10.39,7.79-19.74,0-6-.26-7.28-1.81-10.91-2.6-5.72-7.54-10.39-18.19-17.66-14-9.61-20-17.41-21.55-27.79-1.3-8.83.26-14.81,8-31.17,8-16.88,10.13-23.9,11.43-41,.78-10.91,2.07-15.32,5.19-18.7,3.38-3.63,6.23-4.93,14.29-6,13.24-1.82,21.81-5.2,28.57-11.69,6-5.45,8.57-10.91,8.83-19l.26-6L182.08,200C169.87,186,.79,0,0,0-.25,0,3.91,4.93,8.84,11.17ZM88.58,380.5a10.71,10.71,0,0,0-3.38-14.28C80.79,363.36,74,364.66,74,368.55a2.65,2.65,0,0,0,2.08,2.6c2.34,1.3,2.6,2.6.78,5.45s-1.82,5.46.52,7.28C81.05,386.73,86,385.18,88.58,380.5Z"/><path class="cls-2" d="M193.77,243.88c-6.24,1.82-12.21,8.57-14,15.33-1,4.15-.52,11.69,1.3,14,2.86,3.64,5.46,4.68,12.73,4.68,14.28,0,26.49-6.24,27.79-13.77,1.3-6.23-4.16-14.8-11.69-18.7C206,243.36,197.92,242.59,193.77,243.88Zm16.62,13c2.08-3.12,1.3-6.49-2.6-8.83-7-4.42-17.66-.78-17.66,6,0,3.38,5.46,7,10.65,7C204.16,261,208.83,259,210.39,256.87Z"/></svg>
+                        </a>
+                      </span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div
+            class="elementor-element elementor-element-d142b92 elementor-widget elementor-widget-spacer"
+            data-id="d142b92"
+            data-element_type="widget"
+            data-widget_type="spacer.default"
+          >
+            <div class="elementor-widget-container">
+              <div class="elementor-spacer">
+                <div class="elementor-spacer-inner"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div
+        class="elementor-element elementor-element-ca0c2a4 e-flex e-con-boxed e-con e-parent"
+        data-id="ca0c2a4"
+        data-element_type="container"
+        id="about"
+        data-settings='{"background_background":"classic"}'
+      >
+        <div class="e-con-inner">
+          <div
+            class="elementor-element elementor-element-b2022eb elementor-widget elementor-widget-spacer"
+            data-id="b2022eb"
+            data-element_type="widget"
+            data-widget_type="spacer.default"
+          >
+            <div class="elementor-widget-container">
+              <div class="elementor-spacer">
+                <div class="elementor-spacer-inner"></div>
+              </div>
+            </div>
+          </div>
+          <div
+            class="elementor-element elementor-element-5c90eb0 e-con-full e-flex e-con e-child"
+            data-id="5c90eb0"
+            data-element_type="container"
+          >
+            <div
+              class="elementor-element elementor-element-a95ad9b e-con-full e-flex e-con e-child"
+              data-id="a95ad9b"
+              data-element_type="container"
+              data-settings='{"background_background":"classic"}'
+            >
+              <div
+                class="elementor-element elementor-element-54e5703 elementor-widget__width-initial elementor-widget elementor-widget-heading"
+                data-id="54e5703"
+                data-element_type="widget"
+                data-widget_type="heading.default"
+              >
+                <div class="elementor-widget-container">
+                  <h2 class="elementor-heading-title elementor-size-default">
+                    It’s not finished. It’s not explained. It’s not trying to
+                    look bigger than it is. EMBRIO exists at the very beginning.
+                  </h2>
+                </div>
+              </div>
+              <div
+                class="elementor-element elementor-element-72e02d9 elementor-widget__width-initial elementor-widget elementor-widget-heading"
+                data-id="72e02d9"
+                data-element_type="widget"
+                data-widget_type="heading.default"
+              >
+                <div class="elementor-widget-container">
+                  <h2 class="elementor-heading-title elementor-size-default">
+                    Still small. Still forming. Still undefined. There’s no
+                    shape yet, no direction to follow.
+                  </h2>
+                </div>
+              </div>
+              <div
+                class="elementor-element elementor-element-91f9e4d elementor-widget__width-initial elementor-widget elementor-widget-heading"
+                data-id="91f9e4d"
+                data-element_type="widget"
+                data-widget_type="heading.default"
+              >
+                <div class="elementor-widget-container">
+                  <h2 class="elementor-heading-title elementor-size-default">
+                    Just the quiet moment where something starts. Right now,
+                    it’s simply here — and that’s enough.
+                  </h2>
+                </div>
+              </div>
+              <div
+                class="elementor-element elementor-element-ffb9ff0 elementor-widget elementor-widget-image"
+                data-id="ffb9ff0"
+                data-element_type="widget"
+                data-widget_type="image.default"
+              >
+                <div class="elementor-widget-container">
+                  <img
+                    decoding="async"
+                    width="679"
+                    height="614"
+                    src="https://embrio.fun/wp-content/uploads/2026/01/Asset-11.png"
+                    class="attachment-large size-large wp-image-22"
+                    alt=""
+                    srcset="
+                      https://embrio.fun/wp-content/uploads/2026/01/Asset-11.png         679w,
+                      https://embrio.fun/wp-content/uploads/2026/01/Asset-11-300x271.png 300w
+                    "
+                    sizes="(max-width: 679px) 100vw, 679px"
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
+          <div
+            class="elementor-element elementor-element-b771388 elementor-widget elementor-widget-spacer"
+            data-id="b771388"
+            data-element_type="widget"
+            data-widget_type="spacer.default"
+          >
+            <div class="elementor-widget-container">
+              <div class="elementor-spacer">
+                <div class="elementor-spacer-inner"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div
+        class="elementor-element elementor-element-f0382d0 e-flex e-con-boxed e-con e-parent"
+        data-id="f0382d0"
+        data-element_type="container"
+        data-settings='{"background_background":"classic"}'
+      >
+        <div class="e-con-inner">
+          <div
+            class="elementor-element elementor-element-3073fa0 elementor-widget elementor-widget-spacer"
+            data-id="3073fa0"
+            data-element_type="widget"
+            data-widget_type="spacer.default"
+          >
+            <div class="elementor-widget-container">
+              <div class="elementor-spacer">
+                <div class="elementor-spacer-inner"></div>
+              </div>
+            </div>
+          </div>
+          <div
+            class="elementor-element elementor-element-8efba63 e-con-full e-flex e-con e-child"
+            data-id="8efba63"
+            data-element_type="container"
+          >
+            <div
+              class="elementor-element elementor-element-ef183b9 e-con-full e-flex e-con e-child"
+              data-id="ef183b9"
+              data-element_type="container"
+            >
+              <div
+                class="elementor-element elementor-element-1c13df9 elementor-widget elementor-widget-heading"
+                data-id="1c13df9"
+                data-element_type="widget"
+                data-widget_type="heading.default"
+              >
+                <div class="elementor-widget-container">
+                  <h2 class="elementor-heading-title elementor-size-default">
+                    Let It Cook
+                  </h2>
+                </div>
+              </div>
+              <div
+                class="elementor-element elementor-element-50a0a0d elementor-widget elementor-widget-image"
+                data-id="50a0a0d"
+                data-element_type="widget"
+                data-widget_type="image.default"
+              >
+                <div class="elementor-widget-container">
+                  <img
+                    decoding="async"
+                    width="1024"
+                    height="654"
+                    src="https://embrio.fun/wp-content/uploads/2026/01/Asset-12-1024x654.png"
+                    class="attachment-large size-large wp-image-23"
+                    alt=""
+                    srcset="
+                      https://embrio.fun/wp-content/uploads/2026/01/Asset-12-1024x654.png 1024w,
+                      https://embrio.fun/wp-content/uploads/2026/01/Asset-12-300x192.png   300w,
+                      https://embrio.fun/wp-content/uploads/2026/01/Asset-12-768x490.png   768w,
+                      https://embrio.fun/wp-content/uploads/2026/01/Asset-12-1536x981.png 1536w,
+                      https://embrio.fun/wp-content/uploads/2026/01/Asset-12.png          1721w
+                    "
+                    sizes="(max-width: 1024px) 100vw, 1024px"
+                  />
+                </div>
+              </div>
+              <div
+                class="elementor-element elementor-element-a209929 elementor-widget__width-initial elementor-widget elementor-widget-heading"
+                data-id="a209929"
+                data-element_type="widget"
+                data-widget_type="heading.default"
+              >
+                <div class="elementor-widget-container">
+                  <h2 class="elementor-heading-title elementor-size-default">
+                    No instructions included. Growth happens anyway.
+                  </h2>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div
+            class="elementor-element elementor-element-d20ed5a elementor-widget elementor-widget-spacer"
+            data-id="d20ed5a"
+            data-element_type="widget"
+            data-widget_type="spacer.default"
+          >
+            <div class="elementor-widget-container">
+              <div class="elementor-spacer">
+                <div class="elementor-spacer-inner"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div
+        class="elementor-element elementor-element-561ce1e e-flex e-con-boxed e-con e-parent"
+        data-id="561ce1e"
+        data-element_type="container"
+        id="draw"
+        data-settings='{"background_background":"classic"}'
+      >
+        <div class="e-con-inner">
+          <div
+            class="elementor-element elementor-element-7555527 elementor-widget elementor-widget-spacer"
+            data-id="7555527"
+            data-element_type="widget"
+            data-widget_type="spacer.default"
+          >
+            <div class="elementor-widget-container">
+              <div class="elementor-spacer">
+                <div class="elementor-spacer-inner"></div>
+              </div>
+            </div>
+          </div>
+          <div
+            class="elementor-element elementor-element-21cedcf e-con-full e-flex e-con e-child"
+            data-id="21cedcf"
+            data-element_type="container"
+          >
+            <div
+              class="elementor-element elementor-element-a2e7ffc e-con-full e-flex e-con e-child"
+              data-id="a2e7ffc"
+              data-element_type="container"
+            >
+              <div
+                class="elementor-element elementor-element-d7f7bc4 elementor-widget elementor-widget-heading"
+                data-id="d7f7bc4"
+                data-element_type="widget"
+                data-widget_type="heading.default"
+              >
+                <div class="elementor-widget-container">
+                  <h2 class="elementor-heading-title elementor-size-default">
+                    Go Ahead. Ruin It.
+                  </h2>
+                </div>
+              </div>
+              <div
+                class="elementor-element elementor-element-71d932f elementor-widget elementor-widget-html"
+                data-id="71d932f"
+                data-element_type="widget"
+                data-widget_type="html.default"
+              >
+                <div class="elementor-widget-container">
+                  <!-- GOOGLE FONT -->
+                  <link
+                    href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap"
+                    rel="stylesheet"
+                  />
+
+                  <div class="embryo-draw-wrap">
+                    <div class="embryo-toolbar">
+                      <button onclick="setBrush(4)">✏️ Small</button>
+                      <button onclick="setBrush(10)">🖌️ Big</button>
+                      <button onclick="setEraser()">🧽 Erase</button>
+                      <button onclick="downloadCanvas()">⬇️ Save</button>
+                    </div>
+
+                    <canvas id="embryoCanvas" width="600" height="400"></canvas>
+                  </div>
+
+                  <style>
+                    .embryo-draw-wrap {
+                      background: #000;
+                      padding: 24px;
+                      border-radius: 20px;
+                      border: 3px solid #1c7dff;
+                      box-shadow: 0 0 0 0px #1c7dff, 0 0 15px #1c7dff;
+                      max-width: 1100px;
+                      margin: auto;
+                    }
+
+                    .embryo-toolbar {
+                      display: flex;
+                      gap: 12px;
+                      margin-bottom: 18px;
+                      flex-wrap: wrap;
+                    }
+
+                    .embryo-toolbar button {
+                      font-family: "Patrick Hand", cursive;
+                      font-size: 16px;
+                      background: #000;
+                      color: #1c7dff;
+                      border: 3px solid #1c7dff;
+                      border-radius: 999px;
+                      padding: 8px 18px;
+                      cursor: pointer;
+                      transition: all 0.2s ease;
+                      box-shadow: 3px 3px 0 #1c7dff;
+                    }
+
+                    .embryo-toolbar button:hover {
+                      transform: translate(-2px, -2px) rotate(-1deg);
+                      box-shadow: 6px 6px 0 #1c7dff;
+                      background: #1c7dff;
+                      color: #000;
+                    }
+
+                    .embryo-toolbar button:active {
+                      transform: translate(1px, 1px);
+                      box-shadow: 1px 1px 0 #1c7dff;
+                    }
+
+                    #embryoCanvas {
+                      background: #000;
+                      border-radius: 16px;
+                      display: block;
+                      width: 100%;
+                      cursor: crosshair;
+                      box-shadow: inset 0 0 15px rgba(28, 125, 255, 0.4);
+                    }
+                  </style>
+
+                  <script>
+                    const canvas = document.getElementById("embryoCanvas");
+                    const ctx = canvas.getContext("2d");
+
+                    let drawing = false;
+                    let brushSize = 4;
+                    let color = "#1C7DFF";
+
+                    canvas.addEventListener(
+                      "mousedown",
+                      () => (drawing = true)
+                    );
+                    canvas.addEventListener("mouseup", () => (drawing = false));
+                    canvas.addEventListener(
+                      "mouseleave",
+                      () => (drawing = false)
+                    );
+                    canvas.addEventListener("mousemove", draw);
+
+                    function draw(e) {
+                      if (!drawing) return;
+
+                      const rect = canvas.getBoundingClientRect();
+                      const x =
+                        (e.clientX - rect.left) * (canvas.width / rect.width);
+                      const y =
+                        (e.clientY - rect.top) * (canvas.height / rect.height);
+
+                      ctx.fillStyle = color;
+                      ctx.beginPath();
+                      ctx.arc(x, y, brushSize, 0, Math.PI * 2);
+                      ctx.fill();
+                    }
+
+                    function setBrush(size) {
+                      brushSize = size;
+                      color = "#1C7DFF";
+                    }
+
+                    function setEraser() {
+                      color = "#000";
+                    }
+
+                    function downloadCanvas() {
+                      const link = document.createElement("a");
+                      link.download = "embryo-drawing.png";
+                      link.href = canvas.toDataURL("image/png");
+                      link.click();
+                    }
+                  </script>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div
+            class="elementor-element elementor-element-7487323 elementor-widget elementor-widget-spacer"
+            data-id="7487323"
+            data-element_type="widget"
+            data-widget_type="spacer.default"
+          >
+            <div class="elementor-widget-container">
+              <div class="elementor-spacer">
+                <div class="elementor-spacer-inner"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div
+        class="elementor-element elementor-element-508a831 e-flex e-con-boxed e-con e-parent"
+        data-id="508a831"
+        data-element_type="container"
+        id="community"
+        data-settings='{"background_background":"classic"}'
+      >
+        <div class="e-con-inner">
+          <div
+            class="elementor-element elementor-element-1c46023 elementor-widget elementor-widget-spacer"
+            data-id="1c46023"
+            data-element_type="widget"
+            data-widget_type="spacer.default"
+          >
+            <div class="elementor-widget-container">
+              <div class="elementor-spacer">
+                <div class="elementor-spacer-inner"></div>
+              </div>
+            </div>
+          </div>
+          <div
+            class="elementor-element elementor-element-25b9d4e e-con-full e-flex e-con e-child"
+            data-id="25b9d4e"
+            data-element_type="container"
+          >
+            <div
+              class="elementor-element elementor-element-f2ab565 e-con-full e-grid e-con e-child"
+              data-id="f2ab565"
+              data-element_type="container"
+              data-settings='{"background_background":"classic"}'
+            >
+              <div
+                class="elementor-element elementor-element-cdce9e9 e-con-full e-flex e-con e-child"
+                data-id="cdce9e9"
+                data-element_type="container"
+              >
+                <div
+                  class="elementor-element elementor-element-339a1a9 elementor-widget elementor-widget-image"
+                  data-id="339a1a9"
+                  data-element_type="widget"
+                  data-widget_type="image.default"
+                >
+                  <div class="elementor-widget-container">
+                    <img
+                      loading="lazy"
+                      decoding="async"
+                      width="720"
+                      height="720"
+                      src="https://embrio.fun/wp-content/uploads/2026/01/EMBRIOCOMMUNITY-ezgif.com-video-to-gif-converter.gif"
+                      class="attachment-large size-large wp-image-24"
+                      alt=""
+                    />
+                  </div>
+                </div>
+              </div>
+              <div
+                class="elementor-element elementor-element-5c6d1c2 e-con-full e-flex e-con e-child"
+                data-id="5c6d1c2"
+                data-element_type="container"
+                data-settings='{"background_background":"classic"}'
+              >
+                <div
+                  class="elementor-element elementor-element-b38de22 elementor-widget__width-initial elementor-widget elementor-widget-heading"
+                  data-id="b38de22"
+                  data-element_type="widget"
+                  data-widget_type="heading.default"
+                >
+                  <div class="elementor-widget-container">
+                    <h2 class="elementor-heading-title elementor-size-default">
+                      It’s Still Forming, and Somehow We’re All Watching
+                      Together
+                    </h2>
+                  </div>
+                </div>
+                <div
+                  class="elementor-element elementor-element-f1424e2 e-con-full e-flex e-con e-child"
+                  data-id="f1424e2"
+                  data-element_type="container"
+                >
+                  <div
+                    class="elementor-element elementor-element-1b837a3 elementor-widget elementor-widget-button"
+                    data-id="1b837a3"
+                    data-element_type="widget"
+                    data-widget_type="button.default"
+                  >
+                    <div class="elementor-widget-container">
+                      <div class="elementor-button-wrapper">
+                        <a
+                          class="elementor-button elementor-button-link elementor-size-sm"
+                          href="https://x.com/growthembrioEth"
+                        >
+                          <span class="elementor-button-content-wrapper">
+                            <span class="elementor-button-text">X/Twitter</span>
+                          </span>
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+                  <div
+                    class="elementor-element elementor-element-3772c56 elementor-widget elementor-widget-button"
+                    data-id="3772c56"
+                    data-element_type="widget"
+                    data-widget_type="button.default"
+                  >
+                    <div class="elementor-widget-container">
+                      <div class="elementor-button-wrapper">
+                        <a
+                          class="elementor-button elementor-button-link elementor-size-sm"
+                          href="https://t.me/growthembrioEth"
+                        >
+                          <span class="elementor-button-content-wrapper">
+                            <span class="elementor-button-text">Telegram</span>
+                          </span>
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div
+            class="elementor-element elementor-element-91418c6 elementor-widget elementor-widget-html"
+            data-id="91418c6"
+            data-element_type="widget"
+            data-widget_type="html.default"
+          >
+            <div class="elementor-widget-container">
+              <footer class="embryo-footer">
+                <p>&copy EMBRIO — still forming.</p>
+              </footer>
+
+              <style>
+                .embryo-footer {
+                  margin-top: 120px;
+                  padding: 24px 16px;
+                  text-align: center;
+                  background: #000;
+                  border-top: 3px solid #1c7dff;
+                  box-shadow: 0 -4px 0 #1c7dff;
+                  font-family: "Patrick Hand", cursive;
+                }
+
+                .embryo-footer p {
+                  margin: 0;
+                  color: #1c7dff;
+                  font-size: 16px;
+                  letter-spacing: 0.5px;
+                }
+              </style>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script type="speculationrules">
+      {
+        "prefetch": [
+          {
+            "source": "document",
+            "where": {
+              "and": [
+                { "href_matches": "/*" },
+                {
+                  "not": {
+                    "href_matches": [
+                      "/wp-*.php",
+                      "/wp-admin/*",
+                      "/wp-content/uploads/*",
+                      "/wp-content/*",
+                      "/wp-content/plugins/*",
+                      "/wp-content/themes/twentytwentyfive/*",
+                      "/*\\?(.+)"
+                    ]
+                  }
+                },
+                { "not": { "selector_matches": "a[rel~=\"nofollow\"]" } },
+                {
+                  "not": { "selector_matches": ".no-prefetch, .no-prefetch a" }
+                }
+              ]
+            },
+            "eagerness": "conservative"
+          }
+        ]
+      }
+    </script>
+    <script type="text/javascript">
+      const lazyloadRunObserver = () => {
+        const lazyloadBackgrounds = document.querySelectorAll(
+          `.e-con.e-parent:not(.e-lazyloaded)`
+        );
+        const lazyloadBackgroundObserver = new IntersectionObserver(
+          (entries) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) {
+                let lazyloadBackground = entry.target;
+                if (lazyloadBackground) {
+                  lazyloadBackground.classList.add("e-lazyloaded");
+                }
+                lazyloadBackgroundObserver.unobserve(entry.target);
+              }
+            });
+          },
+          { rootMargin: "200px 0px 200px 0px" }
+        );
+        lazyloadBackgrounds.forEach((lazyloadBackground) => {
+          lazyloadBackgroundObserver.observe(lazyloadBackground);
+        });
+      };
+      const events = ["DOMContentLoaded", "elementor/lazyload/observe"];
+      events.forEach((event) => {
+        document.addEventListener(event, lazyloadRunObserver);
+      });
+    </script>
+    <link
+      rel="stylesheet"
+      id="e-animations-css"
+      href="https://embrio.fun/wp-content/plugins/elementor/assets/lib/animations/animations.min.css?ver=3.23.4"
+      media="all"
+    />
+    <script id="wp-block-template-skip-link-js-after">
+      (function () {
+        var skipLinkTarget = document.querySelector("main"),
+          sibling,
+          skipLinkTargetID,
+          skipLink;
+
+        // Early exit if a skip-link target can't be located.
+        if (!skipLinkTarget) {
+          return;
+        }
+
+        /*
+         * Get the site wrapper.
+         * The skip-link will be injected in the beginning of it.
+         */
+        sibling = document.querySelector(".wp-site-blocks");
+
+        // Early exit if the root element was not found.
+        if (!sibling) {
+          return;
+        }
+
+        // Get the skip-link target's ID, and generate one if it doesn't exist.
+        skipLinkTargetID = skipLinkTarget.id;
+        if (!skipLinkTargetID) {
+          skipLinkTargetID = "wp--skip-link--target";
+          skipLinkTarget.id = skipLinkTargetID;
+        }
+
+        // Create the skip link.
+        skipLink = document.createElement("a");
+        skipLink.classList.add("skip-link", "screen-reader-text");
+        skipLink.id = "wp-skip-link";
+        skipLink.href = "#" + skipLinkTargetID;
+        skipLink.innerText = "Skip to content";
+
+        // Inject the skip link.
+        sibling.parentElement.insertBefore(skipLink, sibling);
+      })();
+
+      //# sourceURL=wp-block-template-skip-link-js-after
+    </script>
+    <script
+      src="https://embrio.fun/wp-content/plugins/elementor-pro/assets/js/webpack-pro.runtime.min.js?ver=3.23.3"
+      id="elementor-pro-webpack-runtime-js"
+    ></script>
+    <script
+      src="https://embrio.fun/wp-content/plugins/elementor/assets/js/webpack.runtime.min.js?ver=3.23.4"
+      id="elementor-webpack-runtime-js"
+    ></script>
+    <script
+      src="https://embrio.fun/wp-includes/js/jquery/jquery.min.js?ver=3.7.1"
+      id="jquery-core-js"
+    ></script>
+    <script
+      src="https://embrio.fun/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1"
+      id="jquery-migrate-js"
+    ></script>
+    <script
+      src="https://embrio.fun/wp-content/plugins/elementor/assets/js/frontend-modules.min.js?ver=3.23.4"
+      id="elementor-frontend-modules-js"
+    ></script>
+    <script
+      src="https://embrio.fun/wp-includes/js/dist/hooks.min.js?ver=dd5603f07f9220ed27f1"
+      id="wp-hooks-js"
+    ></script>
+    <script
+      src="https://embrio.fun/wp-includes/js/dist/i18n.min.js?ver=c26c3dc7bed366793375"
+      id="wp-i18n-js"
+    ></script>
+    <script id="wp-i18n-js-after">
+      wp.i18n.setLocaleData({ "text direction\u0004ltr": ["ltr"] });
+      //# sourceURL=wp-i18n-js-after
+    </script>
+    <script id="elementor-pro-frontend-js-before">
+      var ElementorProFrontendConfig = {
+        ajaxurl: "https:\/\/embrio.fun\/wp-admin\/admin-ajax.php",
+        nonce: "0333688d2a",
+        urls: {
+          assets:
+            "https:\/\/embrio.fun\/wp-content\/plugins\/elementor-pro\/assets\/",
+          rest: "https:\/\/embrio.fun\/index.php\/wp-json\/",
+        },
+        shareButtonsNetworks: {
+          facebook: { title: "Facebook", has_counter: true },
+          twitter: { title: "Twitter" },
+          linkedin: { title: "LinkedIn", has_counter: true },
+          pinterest: { title: "Pinterest", has_counter: true },
+          reddit: { title: "Reddit", has_counter: true },
+          vk: { title: "VK", has_counter: true },
+          odnoklassniki: { title: "OK", has_counter: true },
+          tumblr: { title: "Tumblr" },
+          digg: { title: "Digg" },
+          skype: { title: "Skype" },
+          stumbleupon: { title: "StumbleUpon", has_counter: true },
+          mix: { title: "Mix" },
+          telegram: { title: "Telegram" },
+          pocket: { title: "Pocket", has_counter: true },
+          xing: { title: "XING", has_counter: true },
+          whatsapp: { title: "WhatsApp" },
+          email: { title: "Email" },
+          print: { title: "Print" },
+          "x-twitter": { title: "X" },
+          threads: { title: "Threads" },
+        },
+        facebook_sdk: { lang: "en_US", app_id: "" },
+        lottie: {
+          defaultAnimationUrl:
+            "https:\/\/embrio.fun\/wp-content\/plugins\/elementor-pro\/modules\/lottie\/assets\/animations\/default.json",
+        },
+      };
+      //# sourceURL=elementor-pro-frontend-js-before
+    </script>
+    <script
+      src="https://embrio.fun/wp-content/plugins/elementor-pro/assets/js/frontend.min.js?ver=3.23.3"
+      id="elementor-pro-frontend-js"
+    ></script>
+    <script
+      src="https://embrio.fun/wp-content/plugins/elementor/assets/lib/waypoints/waypoints.min.js?ver=4.0.2"
+      id="elementor-waypoints-js"
+    ></script>
+    <script
+      src="https://embrio.fun/wp-includes/js/jquery/ui/core.min.js?ver=1.13.3"
+      id="jquery-ui-core-js"
+    ></script>
+    <script id="elementor-frontend-js-before">
+      var elementorFrontendConfig = {
+        environmentMode: {
+          edit: false,
+          wpPreview: false,
+          isScriptDebug: false,
+        },
+        i18n: {
+          shareOnFacebook: "Share on Facebook",
+          shareOnTwitter: "Share on Twitter",
+          pinIt: "Pin it",
+          download: "Download",
+          downloadImage: "Download image",
+          fullscreen: "Fullscreen",
+          zoom: "Zoom",
+          share: "Share",
+          playVideo: "Play Video",
+          previous: "Previous",
+          next: "Next",
+          close: "Close",
+          a11yCarouselWrapperAriaLabel:
+            "Carousel | Horizontal scrolling: Arrow Left & Right",
+          a11yCarouselPrevSlideMessage: "Previous slide",
+          a11yCarouselNextSlideMessage: "Next slide",
+          a11yCarouselFirstSlideMessage: "This is the first slide",
+          a11yCarouselLastSlideMessage: "This is the last slide",
+          a11yCarouselPaginationBulletMessage: "Go to slide",
+        },
+        is_rtl: false,
+        breakpoints: { xs: 0, sm: 480, md: 768, lg: 1025, xl: 1440, xxl: 1600 },
+        responsive: {
+          breakpoints: {
+            mobile: {
+              label: "Mobile Portrait",
+              value: 767,
+              default_value: 767,
+              direction: "max",
+              is_enabled: true,
+            },
+            mobile_extra: {
+              label: "Mobile Landscape",
+              value: 880,
+              default_value: 880,
+              direction: "max",
+              is_enabled: false,
+            },
+            tablet: {
+              label: "Tablet Portrait",
+              value: 1024,
+              default_value: 1024,
+              direction: "max",
+              is_enabled: true,
+            },
+            tablet_extra: {
+              label: "Tablet Landscape",
+              value: 1200,
+              default_value: 1200,
+              direction: "max",
+              is_enabled: false,
+            },
+            laptop: {
+              label: "Laptop",
+              value: 1366,
+              default_value: 1366,
+              direction: "max",
+              is_enabled: false,
+            },
+            widescreen: {
+              label: "Widescreen",
+              value: 2400,
+              default_value: 2400,
+              direction: "min",
+              is_enabled: false,
+            },
+          },
+        },
+        version: "3.23.4",
+        is_static: false,
+        experimentalFeatures: {
+          e_optimized_css_loading: true,
+          e_font_icon_svg: true,
+          additional_custom_breakpoints: true,
+          container: true,
+          container_grid: true,
+          e_swiper_latest: true,
+          e_nested_atomic_repeaters: true,
+          e_optimized_control_loading: true,
+          e_onboarding: true,
+          theme_builder_v2: true,
+          home_screen: true,
+          editor_v2: true,
+          "ai-layout": true,
+          e_lazyload: true,
+          e_element_cache: true,
+          "link-in-bio": true,
+          "floating-buttons": true,
+          "display-conditions": true,
+          "form-submissions": true,
+          "taxonomy-filter": true,
+          search: true,
+        },
+        urls: {
+          assets:
+            "https:\/\/embrio.fun\/wp-content\/plugins\/elementor\/assets\/",
+          ajaxurl: "https:\/\/embrio.fun\/wp-admin\/admin-ajax.php",
+        },
+        nonces: { floatingButtonsClickTracking: "8ab4a3afae" },
+        swiperClass: "swiper",
+        settings: { page: [], editorPreferences: [] },
+        kit: {
+          active_breakpoints: ["viewport_mobile", "viewport_tablet"],
+          global_image_lightbox: "yes",
+          lightbox_enable_counter: "yes",
+          lightbox_enable_fullscreen: "yes",
+          lightbox_enable_zoom: "yes",
+          lightbox_enable_share: "yes",
+          lightbox_title_src: "title",
+          lightbox_description_src: "description",
+        },
+        post: {
+          id: 8,
+          title: "Embrio%20Fun",
+          excerpt: "",
+          featuredImage: false,
+        },
+      };
+      //# sourceURL=elementor-frontend-js-before
+    </script>
+    <script
+      src="https://embrio.fun/wp-content/plugins/elementor/assets/js/frontend.min.js?ver=3.23.4"
+      id="elementor-frontend-js"
+    ></script>
+    <script
+      src="https://embrio.fun/wp-content/plugins/elementor-pro/assets/js/elements-handlers.min.js?ver=3.23.3"
+      id="pro-elements-handlers-js"
+    ></script>
+    <script id="wp-emoji-settings" type="application/json">
+      {
+        "baseUrl": "https://s.w.org/images/core/emoji/17.0.2/72x72/",
+        "ext": ".png",
+        "svgUrl": "https://s.w.org/images/core/emoji/17.0.2/svg/",
+        "svgExt": ".svg",
+        "source": {
+          "concatemoji": "https://embrio.fun/wp-includes/js/wp-emoji-release.min.js?ver=6.9"
+        }
+      }
+    </script>
+    <script type="module">
+      /*! This file is auto-generated */
+      const a = JSON.parse(
+          document.getElementById("wp-emoji-settings").textContent
+        ),
+        o = ((window._wpemojiSettings = a), "wpEmojiSettingsSupports"),
+        s = ["flag", "emoji"];
+      function i(e) {
+        try {
+          var t = { supportTests: e, timestamp: new Date().valueOf() };
+          sessionStorage.setItem(o, JSON.stringify(t));
+        } catch (e) {}
+      }
+      function c(e, t, n) {
+        e.clearRect(0, 0, e.canvas.width, e.canvas.height), e.fillText(t, 0, 0);
+        t = new Uint32Array(
+          e.getImageData(0, 0, e.canvas.width, e.canvas.height).data
+        );
+        e.clearRect(0, 0, e.canvas.width, e.canvas.height), e.fillText(n, 0, 0);
+        const a = new Uint32Array(
+          e.getImageData(0, 0, e.canvas.width, e.canvas.height).data
+        );
+        return t.every((e, t) => e === a[t]);
+      }
+      function p(e, t) {
+        e.clearRect(0, 0, e.canvas.width, e.canvas.height), e.fillText(t, 0, 0);
+        var n = e.getImageData(16, 16, 1, 1);
+        for (let e = 0; e < n.data.length; e++) if (0 !== n.data[e]) return !1;
+        return !0;
+      }
+      function u(e, t, n, a) {
+        switch (t) {
+          case "flag":
+            return n(
+              e,
+              "\ud83c\udff3\ufe0f\u200d\u26a7\ufe0f",
+              "\ud83c\udff3\ufe0f\u200b\u26a7\ufe0f"
+            )
+              ? !1
+              : !n(
+                  e,
+                  "\ud83c\udde8\ud83c\uddf6",
+                  "\ud83c\udde8\u200b\ud83c\uddf6"
+                ) &&
+                  !n(
+                    e,
+                    "\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f",
+                    "\ud83c\udff4\u200b\udb40\udc67\u200b\udb40\udc62\u200b\udb40\udc65\u200b\udb40\udc6e\u200b\udb40\udc67\u200b\udb40\udc7f"
+                  );
+          case "emoji":
+            return !a(e, "\ud83e\u1fac8");
+        }
+        return !1;
+      }
+      function f(e, t, n, a) {
+        let r;
+        const o = (r =
+            "undefined" != typeof WorkerGlobalScope &&
+            self instanceof WorkerGlobalScope
+              ? new OffscreenCanvas(300, 150)
+              : document.createElement("canvas")).getContext("2d", {
+            willReadFrequently: !0,
+          }),
+          s = ((o.textBaseline = "top"), (o.font = "600 32px Arial"), {});
+        return (
+          e.forEach((e) => {
+            s[e] = t(o, e, n, a);
+          }),
+          s
+        );
+      }
+      function r(e) {
+        var t = document.createElement("script");
+        (t.src = e), (t.defer = !0), document.head.appendChild(t);
+      }
+      (a.supports = { everything: !0, everythingExceptFlag: !0 }),
+        new Promise((t) => {
+          let n = (function () {
+            try {
+              var e = JSON.parse(sessionStorage.getItem(o));
+              if (
+                "object" == typeof e &&
+                "number" == typeof e.timestamp &&
+                new Date().valueOf() < e.timestamp + 604800 &&
+                "object" == typeof e.supportTests
+              )
+                return e.supportTests;
+            } catch (e) {}
+            return null;
+          })();
+          if (!n) {
+            if (
+              "undefined" != typeof Worker &&
+              "undefined" != typeof OffscreenCanvas &&
+              "undefined" != typeof URL &&
+              URL.createObjectURL &&
+              "undefined" != typeof Blob
+            )
+              try {
+                var e =
+                    "postMessage(" +
+                    f.toString() +
+                    "(" +
+                    [
+                      JSON.stringify(s),
+                      u.toString(),
+                      c.toString(),
+                      p.toString(),
+                    ].join(",") +
+                    "));",
+                  a = new Blob([e], { type: "text/javascript" });
+                const r = new Worker(URL.createObjectURL(a), {
+                  name: "wpTestEmojiSupports",
+                });
+                return void (r.onmessage = (e) => {
+                  i((n = e.data)), r.terminate(), t(n);
+                });
+              } catch (e) {}
+            i((n = f(s, u, c, p)));
+          }
+          t(n);
+        }).then((e) => {
+          for (const n in e)
+            (a.supports[n] = e[n]),
+              (a.supports.everything = a.supports.everything && a.supports[n]),
+              "flag" !== n &&
+                (a.supports.everythingExceptFlag =
+                  a.supports.everythingExceptFlag && a.supports[n]);
+          var t;
+          (a.supports.everythingExceptFlag =
+            a.supports.everythingExceptFlag && !a.supports.flag),
+            a.supports.everything ||
+              ((t = a.source || {}).concatemoji
+                ? r(t.concatemoji)
+                : t.wpemoji && t.twemoji && (r(t.twemoji), r(t.wpemoji)));
+        });
+      //# sourceURL=https://embrio.fun/wp-includes/js/wp-emoji-loader.min.js
+    </script>
+  </body>
+</html>
+
+<!-- Page supported by LiteSpeed Cache 7.7 on 2026-01-12 05:03:39 -->
